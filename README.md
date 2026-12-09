@@ -1,0 +1,35 @@
+# AI škola 360
+
+Responzivní projektový přehled přípravy žádosti do výzvy OP JAK **02_26_048 Poradím se s AI**. Ukazuje doložený stav, klikací časovou osu, úkoly, jednotlivé školy a rizika.
+
+## Co znamenají údaje
+
+Výchozí věcný stav pochází z reportu V020 z 8. prosince 2026: **49/100 bodů manažerského odhadu připravenosti**. Nejde o hodnoticí skóre poskytovatele ani pravděpodobnost získání dotace. Pozdější výroba formulářů či tohoto webu sama nezvyšuje připravenost žádosti.
+
+Časová osa rozlišuje doloženou historii a navržené budoucí kroky. Uplynutí termínu bez nových důkazů nepotvrzuje splnění ani nesplnění úkolu. Číslo dokončených úkolů není vážené procento celkové připravenosti. U škol se ukazují konkrétní kontrolní body, nikoli vymyšlené procento jejich práce.
+
+Jde o **čtecí snímek**. Web se automaticky nepřipojuje k e-mailům, Disku ani Second Brainu. Všichni návštěvníci vidí poslední publikovanou verzi. V prohlížeči se nemění společné úkoly ani neukládají soukromé poznámky.
+
+## Aktualizace
+
+1. Získat nové podklady a aktualizovat hlavní projektové poznámky.
+2. Do `data.json` přenést jen údaje určené pro publikovaný přehled. Aktualizovat `evidenceAsOf` podle věcných důkazů a `asOf` podle poslední publikované aktualizace dat.
+3. Zkontrolovat změny skóre podle stejné metodiky; pouhá existence šablony neznamená podepsanou přílohu.
+4. Spustit `node scripts/validate.mjs` a `node --check app.js` a ověřit web v mobilním a běžném rozlišení.
+5. Commit a push na `main` spustí nové sestavení GitHub Pages. Ověřit publikovanou verzi.
+
+## Místní spuštění
+
+Web nevyžaduje instalaci balíčků. Spusť libovolný statický HTTP server v tomto adresáři, například:
+
+```powershell
+py -m http.server 8765 --bind 127.0.0.1
+```
+
+Potom otevři `http://127.0.0.1:8765/`. Přímé otevření HTML jako souboru nepodporuje načítání JSON ve všech prohlížečích.
+
+## Nasazení a soukromí
+
+GitHub Pages, větev `main`, kořen repozitáře. Všechny prostředky jsou místní, bez analytiky a bez externích knihoven či fontů. Repozitář obsahuje pouze kurátorovaný projektový přehled; původní dokumenty, osobní údaje, kontakty a podpisy sem nepatří. `robots.txt` omezuje indexování, ale nepředstavuje přístupové zabezpečení.
+
+Veřejný zdroj pravidel: [oficiální výzva OP JAK](https://opjak.cz/vyzvy/vyzva-c-02_26_048-poradim-se-s-ai/).
