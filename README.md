@@ -2,6 +2,10 @@
 
 Responzivní projektový přehled přípravy žádosti do výzvy OP JAK **02_26_048 Poradím se s AI**. Ukazuje doložený stav, klikací časovou osu, úkoly, jednotlivé školy a rizika.
 
+Hlavním prvkem úvodní stránky je horizontální Ganttův přehled: řádky fází, kalendářní dny a týdny, pracovní okna, datum doloženého stavu a aktuální den. Přepnutí měřítka nebo vybraného intervalu slouží k prohlížení harmonogramu, nikoli k potvrzování pokroku. Na mobilu se posouvá pouze samotný graf do stran. Barevné řádky označují doložený stav jednotlivých oblastí; délka pruhu není počet odpracovaných dnů ani procento dokončení.
+
+`gantt.rows` rozlišuje historický souhrn a **navržená pracovní okna**. U odborného týmu je vyznačené kontrolní okno, nikoli potvrzený termín dodání. Období po interním cíli je rezerva do oficiální uzávěrky, nikoli schválený plán práce o svátcích. Datum dneška se pohybuje s časem; doložené stavy a skóre se tím nemění.
+
 ## Co znamenají údaje
 
 Výchozí věcný stav pochází z reportu V020 z 8. prosince 2026: **49/100 bodů manažerského odhadu připravenosti**. Nejde o hodnoticí skóre poskytovatele ani pravděpodobnost získání dotace. Pozdější výroba formulářů či tohoto webu sama nezvyšuje připravenost žádosti.

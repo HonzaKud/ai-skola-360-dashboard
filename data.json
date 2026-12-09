@@ -70,6 +70,117 @@
     {"name":"Finální přílohy a podpisy","earned":3,"max":10,"note":"Teplýšovice částečně doložené, opravy a další balíky chybí."},
     {"name":"ISKP, podpis a podání","earned":0,"max":5,"note":"Stav skutečné žádosti a HASH nebyly doložené."}
   ],
+  "gantt": {
+    "start": "2026-12-04",
+    "end": "2026-12-30",
+    "note": "Pracovní okna – návrh do potvrzení. Intervaly nevyjadřují skutečné délky práce ani potvrzené termíny dodání. Stav vychází z doložených podkladů, nikoli z plynutí času.",
+    "rows": [
+      {
+        "id": "g-foundation",
+        "title": "Podklady a pravidla",
+        "start": "2026-12-04",
+        "end": "2026-12-08",
+        "status": "done",
+        "kind": "history",
+        "note": "Historické okno přípravy pravidel a podkladů. Dokončený krok neprokazuje splnění všech podmínek žádosti.",
+        "taskIds": [
+          "t-distribution"
+        ]
+      },
+      {
+        "id": "g-schools",
+        "title": "Školní vstupy",
+        "start": "2026-12-05",
+        "end": "2026-12-11",
+        "status": "progress",
+        "kind": "proposal",
+        "note": "Návrh sběrného a kontrolního okna. Doloženo pět analýz ze šesti, BEAN zbývá; termín není potvrzením dokončení.",
+        "taskIds": [
+          "t-bean",
+          "t-chotysany",
+          "t-participants"
+        ]
+      },
+      {
+        "id": "g-finance",
+        "title": "Rozpočet a ekonomika",
+        "start": "2026-12-09",
+        "end": "2026-12-11",
+        "status": "todo",
+        "kind": "proposal",
+        "note": "Navržené okno pro první rozpočet, ekonomické vstupy a kontrolní bod. Číselný rozpočet není doložen.",
+        "taskIds": [
+          "t-budget",
+          "t-economy"
+        ]
+      },
+      {
+        "id": "g-team",
+        "title": "Odborný tým",
+        "start": "2026-12-09",
+        "end": "2026-12-11",
+        "status": "todo",
+        "kind": "proposal",
+        "note": "Pouze kontrolní okno, dodání neurčeno. Datum dodání personálního balíku nebylo sděleno; tento interval není slíbený termín.",
+        "taskIds": [
+          "t-team"
+        ]
+      },
+      {
+        "id": "g-content",
+        "title": "Cíle a výstupy",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "status": "progress",
+        "kind": "proposal",
+        "note": "Návrh pracovního okna pro odsouhlasení cílů, účastníků a unikátních způsobilých produktů. Nové závazky zatím nejsou schválené.",
+        "taskIds": [
+          "t-goals",
+          "t-products",
+          "t-participants"
+        ]
+      },
+      {
+        "id": "g-signatures",
+        "title": "Podpisy a partnerské doklady",
+        "start": "2026-12-07",
+        "end": "2026-12-16",
+        "status": "progress",
+        "kind": "proposal",
+        "note": "Navržené okno sběru a oprav příloh. Částečné podklady Teplýšovic neznamenají uzavřenou dokumentaci všech škol.",
+        "taskIds": [
+          "t-teplysovice",
+          "t-school-signatures"
+        ]
+      },
+      {
+        "id": "g-final",
+        "title": "Finální kontrola",
+        "start": "2026-12-14",
+        "end": "2026-12-16",
+        "status": "blocked",
+        "kind": "proposal",
+        "note": "Navržené okno finalizace. Závisí na financích, úplném týmu, školních dokladech a systému; dokončení není doloženo.",
+        "taskIds": [
+          "t-final",
+          "t-system"
+        ]
+      },
+      {
+        "id": "g-submit",
+        "title": "Podpis a podání",
+        "start": "2026-12-17",
+        "end": "2026-12-18",
+        "status": "blocked",
+        "kind": "proposal",
+        "note": "Podmíněné pracovní okno k internímu cíli 18. 12. Podání musí provést oprávněná osoba a doložit potvrzení systému.",
+        "taskIds": [
+          "t-submit",
+          "t-system"
+        ]
+      }
+    ]
+  },
   "history": [
     {"date":"2026-12-04","title":"Zahájení a pravidla","description":"Zpracování pravidel a dostupných podkladů; splnění podmínek projektem je samostatnou kontrolou."},
     {"date":"2026-12-06","title":"Čtyři analýzy a distribuce","description":"Analýzy 4/6, tehdejší připravenost 42/100. Rozeslány školní formuláře."},
