@@ -41,3 +41,7 @@ Veřejný zdroj pravidel: [oficiální výzva OP JAK](https://opjak.cz/vyzvy/vyz
 
 ## Aktualizace V024
 Nové audity a podpisové podklady: 55/100. HASH 176JF5 je sdělený identifikátor žádosti, nikoli důkaz podání. Veřejný přehled uvádí konkrétní školní mezery bez kontaktů, podpisů a soukromých příloh. Školní koordinace nepřebírá personální balík odborného týmu.
+
+
+## Aktualizace V025 – aktuální stav
+57/100. Karlov D056 v2 je úplný, podepsaný a s HASHem; audit školy potvrzen. D047 žadatele obsahuje jen první stranu bez podpisu, není hotovou přílohou. Žádné nové finance ani doklad podání. Starší procenta výše jsou historie.

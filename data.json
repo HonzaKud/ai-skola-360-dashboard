@@ -5,14 +5,14 @@
     "status": "V přípravě · podání nepotvrzeno",
     "asOf": "2026-12-10",
     "evidenceAsOf": "2026-12-10",
-    "progress": 55,
-    "progressNote": "Manažerský odhad připravenosti podle V024, zvýšen z 49 na 55 bodů za nové audity, podpisy a sdělený HASH. Není to hodnoticí skóre ani pravděpodobnost podpory. Rozpočet, všechny přílohy a stav systému nejsou uzavřené. Termíny dalších kroků jsou návrhy do potvrzení.",
+    "progress": 57,
+    "progressNote": "Manažerský odhad V025: 57/100, dříve 55. Posun za úplný podepsaný D056 Karlova a školou potvrzený audit. Nový D047 žadatele obsahuje jen první stranu bez podpisu. Rozpočet, všechny přílohy a stav systému nejsou uzavřené. Nejde o oficiální skóre ani pravděpodobnost podpory.",
     "internalDeadline": "2026-12-18",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V024",
+    "sourceVersion": "V025",
     "applicationHash": "176JF5",
-    "hashEvidence": "Sděleno týmem; nejde o potvrzení podání."
+    "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
   },
   "milestones": [
     {
@@ -109,6 +109,19 @@
         "t-participants",
         "t-products",
         "t-goals"
+      ]
+    },
+    {
+      "id": "m-v025",
+      "date": "2026-12-10",
+      "title": "V025: Karlov opravil D056 a potvrdil audit",
+      "status": "done",
+      "kind": "history",
+      "summary": "Sedm nových PDF stran. Karlov D056 s HASHem a podpisem hotový; audit potvrzen. D047 Chotýšan pouze první strana. Připravenost 57/100, rozpočet a podání nadále nedoloženy.",
+      "taskIds": [
+        "t-karlov-d056",
+        "t-audit-followup",
+        "t-chotysany"
       ]
     },
     {
@@ -229,7 +242,7 @@
     {
       "id": "t-chotysany",
       "title": "Sladit analýzu a dokončit přílohy žadatele",
-      "description": "D045 podepsané přijato; zkontrolovat relevanci checkboxů. D047 zůstává pracovní bez podpisu: dokončit s HASHem 176JF5. Sjednotit samostatnou analýzu 31 pedagogů ZŠ + 6 MŠ = 37. Nepoužívat vyřazený Excel.",
+      "description": "D045 podepsané přijato z minula. Nový D047 má HASH 176JF5, ale PDF obsahuje jen první stranu bez pokračování a podpisu. Získat celé podepsané prohlášení. Sjednotit samostatnou analýzu 31 pedagogů ZŠ + 6 MŠ = 37 a finální žádost.",
       "owner": "Náš tým",
       "schoolIds": [
         "chotysany"
@@ -239,7 +252,7 @@
       "due": "2026-12-14",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "V024: podepsaný D045 z 9. 12.; D047 shodný s pracovním předvyplněným vzorem V018.",
+      "evidence": "V025: jednostránkový sken D047 nově obsahuje HASH, neobsahuje podpisovou část. Nejde o hotové podepsané prohlášení.",
       "dependsOn": []
     },
     {
@@ -308,7 +321,7 @@
       "due": "2026-12-11",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "V024: HASH sdělen týmem. Export stavu, finalizace ani skutečné podání v nových podkladech nejsou.",
+      "evidence": "V025: HASH 176JF5 uveden i v novém D056 Karlova a prvé straně D047 Chotýšan. Export ISKP ani doklad finálního stavu/podání nepřibyly.",
       "dependsOn": []
     },
     {
@@ -396,7 +409,7 @@
     {
       "id": "t-school-signatures",
       "title": "Shromáždit úplné školní přílohy",
-      "description": "NEXT a Lukavec: D056 s HASHem 176JF5. Karlov: D052 a opravený D056. Teplýšovice: opravený D056 a kontaktní údaj D050. Všichni čtyři finanční partneři: D054 nebo již uzavřená D053, s částkami od ekonoma. BEAN podle potvrzené role. Podepsané originály zachovat.",
+      "description": "NEXT a Lukavec: D056 s HASHem 176JF5. Karlov: D052; nový D056 v2 už je podepsaný a úplný. Teplýšovice: opravený D056 a kontaktní údaj D050. Všichni čtyři finanční partneři: D054 nebo již uzavřená D053, s reálnými částkami. BEAN podle potvrzené role.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "teplysovice",
@@ -410,7 +423,7 @@
       "due": "2026-12-16",
       "dueKind": "proposal",
       "phase": "Podpisy",
-      "evidence": "V024: NEXT a Lukavec D050/D051/D052; Karlov D050/D051/D056, ale HASH nevyplněn; Teplýšovice dřívější balík s vadami.",
+      "evidence": "V025: Karlov dodal úplný podepsaný D056 v2 s HASHem. Ostatní školy bez nových úplných partnerských příloh; D052 Karlov a větve D054/D053 zůstávají otevřené.",
       "dependsOn": [
         "t-bean",
         "t-budget",
@@ -430,7 +443,7 @@
       "due": "2026-12-16",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "V024: nové podpisy a audity pomohly, finance, úplný tým a konečné přílohy/systém ale nejsou uzavřené.",
+      "evidence": "V025: posun na 57/100, konkrétní dvě mezery Karlova uzavřeny. Finance, úplný tým, školní dokumenty a stav systému nadále brání dokončení.",
       "dependsOn": [
         "t-chotysany",
         "t-budget",
@@ -482,22 +495,38 @@
     {
       "id": "t-audit-followup",
       "title": "Uzavřít mezery auditů a přenést nové počty",
-      "description": "Karlov: doplnit B3, hlavní volby D2/D3 a závěrečnou kontrolu; použít 72 pedagogů místo 55. Lukavec: 20 místo 25; vysvětlit označenou opravu a 10 zařízení vs školní přístupy. Teplýšovice: 16 pedagogů/12 účastníků; vysvětlit techniku a lidskou kontrolu výstupů. Aktualizovat hlavní text, nikoli nový plošný dotazník.",
+      "description": "Karlov: audit již potvrzen školou a D4 doplněno; nepožadovat stejné potvrzení znovu. B3 stále prázdné, u D2/D3 určit hlavní volby a dohodnout měření. Lukavec: vysvětlit označenou opravu a 10 zařízení vs školní přístupy. Teplýšovice: vysvětlit techniku a lidskou kontrolu výstupů. Přenést nové počty do žádosti.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "karlov",
         "lukavec",
         "teplysovice"
       ],
-      "status": "todo",
+      "status": "progress",
       "priority": "high",
       "due": "2026-12-11",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "V024: konkrétní neuzavřené volby a vysvětlení ve třech nových auditech.",
+      "evidence": "V025: čtyřstránkový audit Karlova má potvrzení školy a použitelný postup D4. Ostatní cílené mezery auditů trvají.",
       "dependsOn": [
         "t-audits-received"
       ]
+    },
+    {
+      "id": "t-karlov-d056",
+      "title": "Karlov: opravený podepsaný D056 s HASHem",
+      "description": "Dvě nové stránky D056 v2 tvoří úplné prohlášení s HASHem 176JF5 a podpisem. Nahrazuje starší verzi bez HASHu. Tento konkrétní dokument znovu nevyžadovat.",
+      "owner": "Koordinace škol",
+      "schoolIds": [
+        "karlov"
+      ],
+      "status": "done",
+      "priority": "high",
+      "due": "2026-12-10",
+      "dueKind": "internal",
+      "phase": "Podpisy",
+      "evidence": "V025: obě nové stránky vizuálně zkontrolovány; HASH a podpis přítomny.",
+      "dependsOn": []
     }
   ],
   "schools": [
@@ -507,8 +536,8 @@
       "role": "Žadatelská škola",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Analýza přijata, 31 pedagogů ZŠ + 6 MŠ. Nově podepsaný D045; D047 je stále nepodepsaný pracovní vzor.",
-      "nextStep": "Dokončit D047 s HASHem, sladit analýzu a doložit finance, úplný tým a stav systému.",
+      "summary": "Analýza přijata, 31 pedagogů ZŠ + 6 MŠ. D045 podepsané máme. Nový D047 s HASHem obsahuje pouze první stranu bez podpisu.",
+      "nextStep": "Dodat celé podepsané D047 včetně pokračování a podpisové strany. Sladit analýzu a doložit finance, úplný tým a stav systému.",
       "taskIds": [
         "t-chotysany",
         "t-budget",
@@ -584,14 +613,15 @@
       "role": "Finanční partner",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Podepsané D050/D051/D056 a nový audit. D056 má stále nevyplněný HASH. Nově 72 pedagogů, nejméně 36 plánovaných účastníků.",
-      "nextStep": "Dodat D052, opravit D056 s HASHem a doložit D054 nebo D053; dokončit prázdné položky auditu.",
+      "summary": "D050/D051 a nově úplný podepsaný D056 v2 s HASHem doloženy. Audit nově potvrzen školou; 72 pedagogů, nejméně 36 plánovaných účastníků.",
+      "nextStep": "Dodat D052 a D054 nebo D053. Cíleně doplnit B3, hlavní volby D2/D3 a dohodnout měření. D056 ani potvrzení auditu znovu nevyžadovat.",
       "taskIds": [
         "t-budget",
         "t-system",
         "t-participants",
         "t-school-signatures",
-        "t-audit-followup"
+        "t-audit-followup",
+        "t-karlov-d056"
       ]
     }
   ],
@@ -634,11 +664,12 @@
       "id": "r-signatures",
       "title": "Neúplné školní přílohy",
       "severity": "high",
-      "impact": "Pracovní vzory a částečně podepsaný balík nejsou úplnou dokumentací partnerství.",
-      "mitigation": "Doplnit D056 NEXT/Lukavec, D052 Karlov, opravit HASH v podepsaných prohlášeních a doložit D054 nebo D053 všech finančních partnerů.",
+      "impact": "Nový D047 žadatele je neúplný, chybí konkrétní partnerské přílohy; podepsaný D056 Karlova už je opraven.",
+      "mitigation": "Dodat celé podepsané D047 Chotýšan, D052 Karlova, D056 NEXT/Lukavec, opravit Teplýšovice a doplnit D054 nebo D053 čtyř finančních partnerů.",
       "taskIds": [
         "t-teplysovice",
-        "t-school-signatures"
+        "t-school-signatures",
+        "t-chotysany"
       ]
     },
     {
@@ -706,9 +737,9 @@
     },
     {
       "name": "Potřeby, cíle a logika",
-      "earned": 7,
+      "earned": 8,
       "max": 10,
-      "note": "Tři konkrétně vyplněné audity; jejich uzavření a přenos do schválených cílů zbývá."
+      "note": "Nově potvrzený audit Karlova a použitelný další postup D4; prázdné volby, schválené cíle a přenos do žádosti zbývají."
     },
     {
       "name": "Aktivity, harmonogram, výstupy a rizika",
@@ -730,9 +761,9 @@
     },
     {
       "name": "Finální přílohy a podpisy",
-      "earned": 7,
+      "earned": 8,
       "max": 10,
-      "note": "Nové podpisy NEXT, Lukavce, Karlova a D045 žadatele. Chybějící a vadné přílohy brání uzavření."
+      "note": "Karlov D056 v2 úplný, s HASHem a podpisem. D047 Chotýšan jen první strana; další konkrétní školní přílohy stále chybí."
     },
     {
       "name": "ISKP, podpis a podání",
@@ -765,7 +796,7 @@
         "end": "2026-12-11",
         "status": "progress",
         "kind": "proposal",
-        "note": "Pět analýz ze šesti, nově tři vyplněné audity. BEAN a cílené doplnění auditů zbývají. Okno je návrh do potvrzení.",
+        "note": "Pět analýz ze šesti, Karlov nyní audit potvrdil. BEAN a cílené mezery auditů stále zbývají. Okno je návrh do potvrzení.",
         "taskIds": [
           "t-bean",
           "t-chotysany",
@@ -819,10 +850,11 @@
         "end": "2026-12-16",
         "status": "progress",
         "kind": "proposal",
-        "note": "Podpisové balíky čtyř partnerských škol částečně doloženy; chybí jednotlivá prohlášení a doklady partnerství. Opravy s HASHem 176JF5 do navrženého 16. 12.",
+        "note": "Karlov D056 v2 nově úplný s HASHem a podpisem. D047 Chotýšan jen první strana. Další prohlášení a partnerské doklady stále chybí; termín posledních oprav 16. 12. je návrh.",
         "taskIds": [
           "t-teplysovice",
-          "t-school-signatures"
+          "t-school-signatures",
+          "t-karlov-d056"
         ]
       },
       {
@@ -888,6 +920,11 @@
       "date": "2026-12-09",
       "title": "V024: audity a podepsané balíky",
       "description": "Nové podpisy tří škol a D045 žadatele, tři audity. HASH 176JF5 sdělen týmem; připravenost 55/100. Není to potvrzení podání."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "V025: dvě konkrétní mezery Karlova uzavřeny",
+      "description": "Karlov nový úplný D056 v2 s HASHem a potvrzený audit. D047 žadatele s HASHem, ale bez pokračování a podpisu. Odhad 57/100."
     }
   ],
   "sources": [
