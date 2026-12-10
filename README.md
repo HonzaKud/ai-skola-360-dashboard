@@ -37,3 +37,7 @@ Potom otevři `http://127.0.0.1:8765/`. Přímé otevření HTML jako souboru ne
 GitHub Pages, větev `main`, kořen repozitáře. Všechny prostředky jsou místní, bez analytiky a bez externích knihoven či fontů. Repozitář obsahuje pouze kurátorovaný projektový přehled; původní dokumenty, osobní údaje, kontakty a podpisy sem nepatří. `robots.txt` omezuje indexování, ale nepředstavuje přístupové zabezpečení.
 
 Veřejný zdroj pravidel: [oficiální výzva OP JAK](https://opjak.cz/vyzvy/vyzva-c-02_26_048-poradim-se-s-ai/).
+
+
+## Aktualizace V024
+Nové audity a podpisové podklady: 55/100. HASH 176JF5 je sdělený identifikátor žádosti, nikoli důkaz podání. Veřejný přehled uvádí konkrétní školní mezery bez kontaktů, podpisů a soukromých příloh. Školní koordinace nepřebírá personální balík odborného týmu.
