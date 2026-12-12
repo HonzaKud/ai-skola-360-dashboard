@@ -3,14 +3,14 @@
     "title": "AI škola 360°",
     "subtitle": "Příprava společné žádosti šesti škol ve výzvě Poradím se s AI",
     "status": "V přípravě · podání nepotvrzeno",
-    "asOf": "2026-12-10",
-    "evidenceAsOf": "2026-12-10",
-    "progress": 57,
-    "progressNote": "Manažerský odhad V025: 57/100, dříve 55. Posun za úplný podepsaný D056 Karlova a školou potvrzený audit. Nový D047 žadatele obsahuje jen první stranu bez podpisu. Rozpočet, všechny přílohy a stav systému nejsou uzavřené. Nejde o oficiální skóre ani pravděpodobnost podpory.",
+    "asOf": "2026-12-12",
+    "evidenceAsOf": "2026-12-12",
+    "progress": 58,
+    "progressNote": "Manažerský odhad V026: 58/100. Přijat dotazník BEAN; role a počty osob neuzavřeny. Dosavadní předávka školních podkladů je kompletní. Číselný rozpočet jen avizován, podání nepotvrzeno. Nejde o oficiální skóre ani pravděpodobnost podpory.",
     "internalDeadline": "2026-12-18",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V025",
+    "sourceVersion": "V026",
     "applicationHash": "176JF5",
     "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
   },
@@ -185,6 +185,18 @@
       "taskIds": [
         "t-submit"
       ]
+    },
+    {
+      "id": "m-v026",
+      "date": "2026-12-12",
+      "title": "V026: BEAN přijat, stav 58/100",
+      "status": "done",
+      "kind": "history",
+      "summary": "Dotazník BEAN přijat; dosavadní předávka podkladů kompletní. Role, počty, rozpočet a podpisové mezery stále otevřené.",
+      "taskIds": [
+        "t-bean",
+        "t-budget"
+      ]
     }
   ],
   "tasks": [
@@ -225,18 +237,18 @@
     },
     {
       "id": "t-bean",
-      "title": "Doplnit poslední analýzu BEAN",
-      "description": "Získat analýzu potřeb, potvrzenou roli, skutečně zapojená IZO, relevantní pedagogy a odpovídající dokumenty. Ostatním školám znovu neposílat plošný dotazník.",
+      "title": "Uzavřít zapojení BEAN a předat formuláře",
+      "description": "Dotazník přijat. Potvrdit roli a tok peněz, rozsah pracovišť a forem studia, unikátní počet pedagogů a plán 30 účastníků za celý projekt. Vyjasnit další avizovanou školu. Předat čisté oficiální formuláře podle role.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "bean"
       ],
-      "status": "todo",
+      "status": "progress",
       "priority": "critical",
-      "due": "2026-12-11",
+      "due": "2026-12-14",
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "V024: ani nová dávka neobsahuje analýzu BEAN; role a podepsaný souhlas chybí.",
+      "evidence": "V026: vyplněný dotazník přijat; stejné IZO ve třech řádcích 52/17/16, dvě součtové nuly. Z těchto hodnot nelze určit konečné minimum.",
       "dependsOn": []
     },
     {
@@ -270,10 +282,10 @@
       ],
       "status": "todo",
       "priority": "critical",
-      "due": "2026-12-11",
+      "due": "2026-12-14",
       "dueKind": "proposal",
       "phase": "Finance",
-      "evidence": "V020: číselný rozpočet není doložen. D054 vyžaduje celkové způsobilé výdaje a podíl partnera.",
+      "evidence": "V026: základní plán podle sdělení rozpracován, předběžně slíben na neděli; skutečný soubor nepředán.",
       "dependsOn": []
     },
     {
@@ -346,7 +358,7 @@
     {
       "id": "t-participants",
       "title": "Rozdělit 105 plánovaných účastníků",
-      "description": "Nové audity plánují Karlov 36, Lukavec 15, Teplýšovice 12 osob, dohromady 63. Doplnit zbývající školy a rozpis celého modelu 105 osob po IZO a aktivitách. Minimum 16 společných + 10 individuálních jednotek po 45 minutách na osobu za celý projekt; ne měsíčně ani ročně.",
+      "description": "Nové audity plánují Karlov 36, Lukavec 15, Teplýšovice 12 osob, dohromady 63. Doplnit zbývající školy a rozpis celého modelu 105 osob po IZO a aktivitách. Minimum 16 společných + 10 individuálních jednotek po 45 minutách na osobu za celý projekt; ne měsíčně ani ročně. BEAN uvádí 30 osob; nelze je automaticky přičíst k modelu 105 bez ověření.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "chotysany",
@@ -443,7 +455,7 @@
       "due": "2026-12-16",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "V025: posun na 57/100, konkrétní dvě mezery Karlova uzavřeny. Finance, úplný tým, školní dokumenty a stav systému nadále brání dokončení.",
+      "evidence": "V026: 58/100. Bez rozpočtu, celého týmu, zbývajících podpisů a kontroly systému nelze dokončit.",
       "dependsOn": [
         "t-chotysany",
         "t-budget",
@@ -581,10 +593,10 @@
       "id": "bean",
       "name": "BEAN – SOŠ a SOU",
       "role": "Spolupracující škola · role nepotvrzena",
-      "analysis": "missing",
+      "analysis": "partial",
       "documents": "missing",
-      "summary": "Jediná chybějící analýza. Role, rozsah zapojení a potřebné přílohy nejsou uzavřené.",
-      "nextStep": "Dodat analýzu a potvrdit roli, zapojená IZO, pedagogy a dokumenty.",
+      "summary": "Dotazník přijat; soukromá s.r.o., dvě pracoviště pod jedním uvedeným IZO. Plán 30 osob za celý projekt, role a unikátní počet pedagogů neuzavřeny.",
+      "nextStep": "Potvrdit roli, rozsah a počty; získat D050 a relevantní partnerské přílohy. Čisté vzory připravené, podpisy chybí.",
       "taskIds": [
         "t-bean",
         "t-participants",
@@ -631,7 +643,7 @@
       "title": "Nedoložený číselný rozpočet",
       "severity": "critical",
       "impact": "Nelze uzavřít ekonomickou proveditelnost, finanční podíly ani některé partnerské přílohy.",
-      "mitigation": "Připravit rozpočet, vlastní zdroje a cash-flow; výsledek vyhodnotit v kontrolním bodu 11. 12.",
+      "mitigation": "Dodat skutečný plán, částky partnerů, vlastní zdroje a cash-flow, následně uzavřít D054 nebo D053.",
       "taskIds": [
         "t-budget",
         "t-economy"
@@ -641,8 +653,8 @@
       "id": "r-bean",
       "title": "Neuzavřené zapojení BEAN",
       "severity": "critical",
-      "impact": "Chybějící analýza a role brání spolehlivému uzavření školního modelu a souvisejících dokumentů.",
-      "mitigation": "Cíleně doplnit poslední školní vstup a podle potvrzené role určit přílohy.",
+      "impact": "Dotazník máme, ale role, unikátní pedagogové a rozsah zapojení nejsou uzavřené.",
+      "mitigation": "Jeden cílený hovor, potvrzení role a rozsahu, předání správných formulářů a získání podpisů.",
       "taskIds": [
         "t-bean",
         "t-participants",
@@ -698,7 +710,7 @@
       "id": "r-deadline",
       "title": "Vánoce a interní termín",
       "severity": "high",
-      "impact": "Pokud 11. 12. chybějí finance nebo klíčové doklady, podání 18. 12. není spolehlivé. Sváteční dostupnost zmenšuje rezervu.",
+      "impact": "Bez rozpočtu, role BEAN a podpisů není interní cíl 18. 12. spolehlivě zajištěn. Vánoce zmenšují rezervu.",
       "mitigation": "V kontrolním bodu ověřit kapacity a klíčové doklady; opravy soustředit do 14.–16. 12., nečekat na svátky.",
       "taskIds": [
         "t-budget",
@@ -731,9 +743,9 @@
     },
     {
       "name": "Školy a zapojení",
-      "earned": 15,
+      "earned": 16,
       "max": 20,
-      "note": "Pět analýz, čtyři finanční role; BEAN chybí."
+      "note": "Podklady ke všem šesti školám; BEAN vyžaduje uzavřít roli, počty a dokumenty."
     },
     {
       "name": "Potřeby, cíle a logika",
@@ -793,10 +805,10 @@
         "id": "g-schools",
         "title": "Školní vstupy",
         "start": "2026-12-05",
-        "end": "2026-12-11",
+        "end": "2026-12-15",
         "status": "progress",
         "kind": "proposal",
-        "note": "Pět analýz ze šesti, Karlov nyní audit potvrdil. BEAN a cílené mezery auditů stále zbývají. Okno je návrh do potvrzení.",
+        "note": "Podklady 6/6; BEAN role a počty neuzavřeny. Veškerá dosavadní předávka je kompletní. Cílené doplnění je návrh do 15. 12.",
         "taskIds": [
           "t-bean",
           "t-chotysany",
@@ -808,10 +820,10 @@
         "id": "g-finance",
         "title": "Rozpočet a ekonomika",
         "start": "2026-12-09",
-        "end": "2026-12-11",
+        "end": "2026-12-15",
         "status": "todo",
         "kind": "proposal",
-        "note": "Navržené okno pro první rozpočet, ekonomické vstupy a kontrolní bod. Číselný rozpočet není doložen.",
+        "note": "Základ finančního plánu pouze avizován. Navržené okno do 15. 12. není potvrzené datum dodání.",
         "taskIds": [
           "t-budget",
           "t-economy"
@@ -925,6 +937,11 @@
       "date": "2026-12-10",
       "title": "V025: dvě konkrétní mezery Karlova uzavřeny",
       "description": "Karlov nový úplný D056 v2 s HASHem a potvrzený audit. D047 žadatele s HASHem, ale bez pokračování a podpisu. Odhad 57/100."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "V026: 58/100 a kompletní dosavadní předávka",
+      "description": "BEAN dotazník zpracován. Žádné další staré podklady od školní koordinace nečekáme. Nově je třeba dokončit role, počty, finanční plán a konkrétní přílohy."
     }
   ],
   "sources": [
