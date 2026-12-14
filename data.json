@@ -3,14 +3,14 @@
     "title": "AI škola 360°",
     "subtitle": "Příprava společné žádosti šesti škol ve výzvě Poradím se s AI",
     "status": "V přípravě · podání nepotvrzeno",
-    "asOf": "2026-12-12",
-    "evidenceAsOf": "2026-12-12",
+    "asOf": "2026-12-14",
+    "evidenceAsOf": "2026-12-13",
     "progress": 58,
-    "progressNote": "Manažerský odhad V026: 58/100. Přijat dotazník BEAN; role a počty osob neuzavřeny. Dosavadní předávka školních podkladů je kompletní. Číselný rozpočet jen avizován, podání nepotvrzeno. Nejde o oficiální skóre ani pravděpodobnost podpory.",
+    "progressNote": "Manažerský odhad V028: 58/100 beze změny. Aktualizovaný BEAN: upřesněny počty a ekonomické vstupy. Šest škol; role, rozpočet, podpisy a podání stále neuzavřeny. Nejde o oficiální skóre ani pravděpodobnost podpory.",
     "internalDeadline": "2026-12-18",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V026",
+    "sourceVersion": "V028",
     "applicationHash": "176JF5",
     "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
   },
@@ -197,6 +197,19 @@
         "t-bean",
         "t-budget"
       ]
+    },
+    {
+      "id": "m-v028",
+      "date": "2026-12-13",
+      "title": "V028: aktualizovaný BEAN, stav 58/100",
+      "status": "done",
+      "kind": "history",
+      "summary": "Zpřesněny osoby a ekonomické vstupy. Sestava šesti škol zachována. Nepřibyl celkový rozpočet, podpis ani doklad podání.",
+      "taskIds": [
+        "t-bean",
+        "t-budget",
+        "t-economy"
+      ]
     }
   ],
   "tasks": [
@@ -238,7 +251,7 @@
     {
       "id": "t-bean",
       "title": "Uzavřít zapojení BEAN a předat formuláře",
-      "description": "Dotazník přijat. Potvrdit roli a tok peněz, rozsah pracovišť a forem studia, unikátní počet pedagogů a plán 30 účastníků za celý projekt. Vyjasnit další avizovanou školu. Předat čisté oficiální formuláře podle role.",
+      "description": "Potvrdit roli a tok peněz, zařazené IZO a formy studia. Skupiny 17 a 16 jsou podle nového dotazníku součástí 52 pedagogů; nesčítat na 85. Sjednotit nulová pole s plánem 30 účastníků za celý projekt. Získat D050 a přílohy podle role. Druhá právnická osoba BEAN do této žádosti nepatří.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "bean"
@@ -248,7 +261,7 @@
       "due": "2026-12-14",
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "V026: vyplněný dotazník přijat; stejné IZO ve třech řádcích 52/17/16, dvě součtové nuly. Z těchto hodnot nelze určit konečné minimum.",
+      "evidence": "V028: nový dotazník z 13. 12. zpřesňuje překryv osob a ekonomické vstupy. Role, podpisy a konečný rozsah stále neuzavřeny.",
       "dependsOn": []
     },
     {
@@ -285,13 +298,13 @@
       "due": "2026-12-14",
       "dueKind": "proposal",
       "phase": "Finance",
-      "evidence": "V026: základní plán podle sdělení rozpracován, předběžně slíben na neděli; skutečný soubor nepředán.",
+      "evidence": "V028: doplněny ekonomické údaje jedné školy, nikoli celkový finanční plán žádosti. Rozpočet, podíly a cash-flow stále nedodány.",
       "dependsOn": []
     },
     {
       "id": "t-economy",
       "title": "Doložit ekonomickou proveditelnost",
-      "description": "Doplnit vlastní zdroje, relevantní obrat, de minimis a cash-flow za projekt. Strop výzvy sám nepotvrzuje dostupné financování.",
+      "description": "Doplnit vlastní zdroje, relevantní obrat, de minimis a cash-flow za projekt. Strop výzvy sám nepotvrzuje dostupné financování. BEAN dodal předběžné výnosy bez roků a účetních dokladů. Potvrdit nákupní množství: 60 zařízení v číselném poli proti 20 PC + 20 notebookům ve zdůvodnění.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
@@ -397,7 +410,7 @@
     {
       "id": "t-goals",
       "title": "Odsouhlasit cíle a návaznost",
-      "description": "Schválit nebo upravit návrhy A4/A6, diferenciaci výuky, zastupitelnost, komunikaci s rodiči a pokračování po projektu včetně nákladů. Potvrdit aktivity škol a pracovní harmonogram.",
+      "description": "Schválit nebo upravit návrhy A4/A6, diferenciaci výuky, zastupitelnost, komunikaci s rodiči a pokračování po projektu včetně nákladů. Potvrdit aktivity škol a pracovní harmonogram. BEAN navrhuje AI asistenty pro odborný výcvik a doučování; uzavřít cílovou skupinu, výstupy a rozsah před zanesením do závazků.",
       "owner": "Odborný tým",
       "schoolIds": [
         "chotysany",
@@ -455,7 +468,7 @@
       "due": "2026-12-16",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "V026: 58/100. Bez rozpočtu, celého týmu, zbývajících podpisů a kontroly systému nelze dokončit.",
+      "evidence": "V028: 58/100 beze změny. Nové upřesnění BEAN nenahrazuje rozpočet, tým, podpisy a kontrolu systému.",
       "dependsOn": [
         "t-chotysany",
         "t-budget",
@@ -595,8 +608,8 @@
       "role": "Spolupracující škola · role nepotvrzena",
       "analysis": "partial",
       "documents": "missing",
-      "summary": "Dotazník přijat; soukromá s.r.o., dvě pracoviště pod jedním uvedeným IZO. Plán 30 osob za celý projekt, role a unikátní počet pedagogů neuzavřeny.",
-      "nextStep": "Potvrdit roli, rozsah a počty; získat D050 a relevantní partnerské přílohy. Čisté vzory připravené, podpisy chybí.",
+      "summary": "Aktualizovaný dotazník: 52 pedagogů, skupiny 17/16 se zahrnují do 52. Plán 30 osob za celý projekt. Ekonomické vstupy doplněny, role a podpisy neuzavřeny. Druhá právnická osoba BEAN do tohoto projektu nepatří.",
+      "nextStep": "Potvrdit roli, rozsah IZO a formy studia; sjednotit počty účastníků. Doložit ekonomické údaje a vyjasnit 60 vs. 40 výukových zařízení. Získat D050 a relevantní partnerské přílohy.",
       "taskIds": [
         "t-bean",
         "t-participants",
@@ -653,7 +666,7 @@
       "id": "r-bean",
       "title": "Neuzavřené zapojení BEAN",
       "severity": "critical",
-      "impact": "Dotazník máme, ale role, unikátní pedagogové a rozsah zapojení nejsou uzavřené.",
+      "impact": "Překryv skupin pedagogů upřesněn, ale role a rozsah nejsou uzavřené. Druhou právnickou osobu neslučovat; nákupní množství 60 vs. 40 je rozporné.",
       "mitigation": "Jeden cílený hovor, potvrzení role a rozsahu, předání správných formulářů a získání podpisů.",
       "taskIds": [
         "t-bean",
@@ -808,7 +821,7 @@
         "end": "2026-12-15",
         "status": "progress",
         "kind": "proposal",
-        "note": "Podklady 6/6; BEAN role a počty neuzavřeny. Veškerá dosavadní předávka je kompletní. Cílené doplnění je návrh do 15. 12.",
+        "note": "V028: podklady 6/6, BEAN počty zpřesněny. Role, podpisy a cílené opravy neuzavřeny. Druhou školu nepřidávat. Cílené doplnění je návrh do 15. 12.",
         "taskIds": [
           "t-bean",
           "t-chotysany",
@@ -942,6 +955,11 @@
       "date": "2026-12-12",
       "title": "V026: 58/100 a kompletní dosavadní předávka",
       "description": "BEAN dotazník zpracován. Žádné další staré podklady od školní koordinace nečekáme. Nově je třeba dokončit role, počty, finanční plán a konkrétní přílohy."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "V028: zpřesnění BEAN bez zvýšení skóre",
+      "description": "Aktualizovaný dotazník přiřazen správné právnické osobě. Upřesněn překryv pedagogů, doplněny ekonomické vstupy a námět odborného výcviku a doučování. Druhá škola nepatří do této žádosti. Připravenost 58/100."
     }
   ],
   "sources": [
