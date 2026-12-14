@@ -45,3 +45,14 @@ Nové audity a podpisové podklady: 55/100. HASH 176JF5 je sdělený identifiká
 
 ## Aktualizace V025 – aktuální stav
 57/100. Karlov D056 v2 je úplný, podepsaný a s HASHem; audit školy potvrzen. D047 žadatele obsahuje jen první stranu bez podpisu, není hotovou přílohou. Žádné nové finance ani doklad podání. Starší procenta výše jsou historie.
+
+
+## Prostorová pracovna / VR
+
+Otevři `vr.html`, také přes tlačítko v hlavním dashboardu. Obsahuje celý hlavní projekt: všech šest škol, 18 aktuálně evidovaných úkolů, 24 dokumentových kontrolních bodů, rizika, milníky a Gantt. Data zůstávají v jediném `data.json`; `schools[].documentChecks` zpřesňují stav konkrétních příloh. Žádné boční projekty ani původní dokumenty se neimportují.
+
+Na počítači funguje úplný klávesnicově dostupný seznam a volitelný 3D náhled (tažení myší otáčí pohled, klik vybírá). V podporovaném headsetovém prohlížeči přes HTTPS zvol Vstoupit do VR. Ovladačem namiř a stiskni spoušť; panely mají vlastní Domů, Zpět, Připnout, stránkování a Vycentrovat. Položka bez odkazu otevírá úplnou čtečku. Časová osa má klikací fáze. Dva připnuté detaily lze porovnat vedle aktuálního panelu. Centrovaní se přizpůsobí výšce hlavy. Ukončení VR přes systémové ovládání headsetu.
+
+Připnuté stránky a poslední otevřený detail jsou uloženy jen v místním localStorage. Žádné změny společných úkolů, nahrávání hlasu, analytika ani placená služba. Three.js 0.187.0 (MIT) je uložen v `vendor/`, aby web nevyžadoval CDN. `vr-model.js` vytváří čtecí model, `vr.js` řídí navigaci a 2D pohled, `vr-scene.js` prostor a WebXR. Pro nové projekty není připraven import ani přepínač; tato verze je pouze celý hlavní projekt.
+
+Kontroly: `node scripts/validate.mjs`, `node scripts/validate-vr.mjs`, `node --check vr.js`, `node --check vr-scene.js`. Browserové ověření nenahrazuje fyzický test brýlí a jejich ovladačů.

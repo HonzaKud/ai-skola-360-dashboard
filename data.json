@@ -569,6 +569,22 @@
         "t-economy",
         "t-system",
         "t-submit"
+      ],
+      "documentChecks": [
+        {
+          "id": "D045",
+          "title": "D045 – doložený formulář",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-chotysany"
+        },
+        {
+          "id": "D047",
+          "title": "D047 – prohlášení žadatele",
+          "status": "partial",
+          "evidence": "Doložena pouze první strana s HASH, bez pokračování a podpisové strany. Dodat celý podepsaný dokument.",
+          "taskId": "t-chotysany"
+        }
       ]
     },
     {
@@ -585,6 +601,43 @@
         "t-participants",
         "t-school-signatures",
         "t-audit-followup"
+      ],
+      "documentChecks": [
+        {
+          "id": "D050",
+          "title": "D050 – souhlas školy",
+          "status": "partial",
+          "evidence": "Podepsaný dokument přijat, finanční partner. Opravit kontaktní údaj novým řádně podepsaným dokumentem.",
+          "taskId": "t-teplysovice"
+        },
+        {
+          "id": "D051",
+          "title": "D051 – čestné prohlášení partnera",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-teplysovice"
+        },
+        {
+          "id": "D052",
+          "title": "D052 – přijatelnost partnera",
+          "status": "partial",
+          "evidence": "Podepsaný dokument přijat; zkontrolovat relevanci označených voleb.",
+          "taskId": "t-teplysovice"
+        },
+        {
+          "id": "D056",
+          "title": "D056 – veřejná podpora partnera",
+          "status": "partial",
+          "evidence": "Podepsaný dokument přijat bez HASH. Opravit nebo znovu vydat s HASH 176JF5; neupravovat podepsaný sken za signatáře.",
+          "taskId": "t-teplysovice"
+        },
+        {
+          "id": "FIN",
+          "title": "D054 nebo D053 – finanční partnerství",
+          "status": "missing",
+          "evidence": "Doklad nedoložen; uzavřít finanční částky a skutečný stav partnerství.",
+          "taskId": "t-teplysovice"
+        }
       ]
     },
     {
@@ -600,6 +653,43 @@
         "t-participants",
         "t-goals",
         "t-school-signatures"
+      ],
+      "documentChecks": [
+        {
+          "id": "D050",
+          "title": "D050 – souhlas školy",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D051",
+          "title": "D051 – čestné prohlášení partnera",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D052",
+          "title": "D052 – přijatelnost partnera",
+          "status": "partial",
+          "evidence": "Podepsaný dokument přijat; ověřit relevanci voleb týkajících se zřizovatele.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D056",
+          "title": "D056 – veřejná podpora partnera",
+          "status": "missing",
+          "evidence": "Dodat dokument s HASH 176JF5.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "FIN",
+          "title": "D054 nebo D053 – finanční partnerství",
+          "status": "missing",
+          "evidence": "Relevantní prohlášení nebo uzavřená smlouva zatím nedoloženy. Nutné reálné částky z rozpočtu.",
+          "taskId": "t-school-signatures"
+        }
       ]
     },
     {
@@ -614,6 +704,22 @@
         "t-bean",
         "t-participants",
         "t-school-signatures"
+      ],
+      "documentChecks": [
+        {
+          "id": "D050",
+          "title": "D050 – souhlas spolupracující školy",
+          "status": "missing",
+          "evidence": "V dostupné předávce nedoložen. Nejprve uzavřít roli školy a skutečný rozsah zapojení.",
+          "taskId": "t-bean"
+        },
+        {
+          "id": "ROLE",
+          "title": "Partnerské přílohy podle role",
+          "status": "todo",
+          "evidence": "Role a tok peněz nepotvrzeny. Podle rozhodnutí určit příslušné D051/D052/D056 a větev D054 nebo D053. Nepovažovat za všechny automaticky povinné.",
+          "taskId": "t-bean"
+        }
       ]
     },
     {
@@ -630,6 +736,43 @@
         "t-goals",
         "t-school-signatures",
         "t-audit-followup"
+      ],
+      "documentChecks": [
+        {
+          "id": "D050",
+          "title": "D050 – souhlas školy",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D051",
+          "title": "D051 – čestné prohlášení partnera",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D052",
+          "title": "D052 – přijatelnost partnera",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D056",
+          "title": "D056 – veřejná podpora partnera",
+          "status": "missing",
+          "evidence": "Dodat dokument s HASH 176JF5.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "FIN",
+          "title": "D054 nebo D053 – finanční partnerství",
+          "status": "missing",
+          "evidence": "Doklad nedoložen; nejprve uzavřít skutečné finanční částky a stav partnerství.",
+          "taskId": "t-school-signatures"
+        }
       ]
     },
     {
@@ -647,6 +790,43 @@
         "t-school-signatures",
         "t-audit-followup",
         "t-karlov-d056"
+      ],
+      "documentChecks": [
+        {
+          "id": "D050",
+          "title": "D050 – souhlas školy",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D051",
+          "title": "D051 – čestné prohlášení partnera",
+          "status": "done",
+          "evidence": "Podepsaný dokument přijat.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D052",
+          "title": "D052 – přijatelnost partnera",
+          "status": "missing",
+          "evidence": "V dostupných podkladech chybí.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D056",
+          "title": "D056 v2 – veřejná podpora partnera",
+          "status": "done",
+          "evidence": "Úplný podepsaný dokument s HASH doložen. Nevyžadovat znovu.",
+          "taskId": "t-karlov-d056"
+        },
+        {
+          "id": "FIN",
+          "title": "D054 nebo D053 – finanční partnerství",
+          "status": "missing",
+          "evidence": "Doklad zatím nedoložen; nutné skutečné částky rozpočtu.",
+          "taskId": "t-school-signatures"
+        }
       ]
     }
   ],
