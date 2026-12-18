@@ -3,14 +3,14 @@
     "title": "AI škola 360°",
     "subtitle": "Příprava společné žádosti šesti škol ve výzvě Poradím se s AI",
     "status": "V přípravě · podání nepotvrzeno",
-    "asOf": "2026-12-17",
-    "evidenceAsOf": "2026-12-17",
-    "progress": 62,
-    "progressNote": "Manažerský odhad 62/100. Potvrzena sestava s OA Vlašim, doručen pracovní rozpočet, návrh týmu a plán. Zbývají audit a doklady Vlašimi, sjednocení částek a účastníků, podpisy a ISKP.",
+    "asOf": "2026-12-18",
+    "evidenceAsOf": "2026-12-18",
+    "progress": 64,
+    "progressNote": "Manažerský odhad 64/100. Doručen jmenovitý návrh týmu a aktualizovaný model rozpočtu. Otevřené jsou potvrzení týmu, audit a doklady Vlašimi, účastníci, podpisy a ISKP.",
     "internalDeadline": "2026-12-18",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V029",
+    "sourceVersion": "V030",
     "applicationHash": "176JF5",
     "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
   },
@@ -218,6 +218,18 @@
         "t-budget",
         "t-team"
       ]
+    },
+    {
+      "id": "m-v030",
+      "date": "2026-12-18",
+      "title": "Zpřesněn návrh týmu a rozpočtu",
+      "status": "done",
+      "kind": "history",
+      "summary": "Pracovní jmenovité obsazení a kapacity doplněny. Připravenost 64/100.",
+      "taskIds": [
+        "t-team",
+        "t-budget"
+      ]
     }
   ],
   "tasks": [
@@ -306,7 +318,7 @@
       "due": "2026-12-18",
       "dueKind": "proposal",
       "phase": "Finance",
-      "evidence": "V029: finanční plán a výpočet v Excelu přijaty jako pracovní podklady.",
+      "evidence": "V030: přepočítán model týmových nákladů a provozní rezervy. Rozpočtová varianta čeká na uzavření.",
       "dependsOn": []
     },
     {
@@ -330,7 +342,7 @@
     {
       "id": "t-team",
       "title": "Dodat úplný personální balík",
-      "description": "Doložit úplný tým, bezpečnostního experta, finanční řízení, kvalifikace a úvazky. Expert nejméně 0,1 FTE každý měsíc během A2. Personální balík zůstává odbornému týmu, dodání jako poslední podle předchozí dohody; školní koordinace jej nepřebírá.",
+      "description": "Potvrdit navržené obsazení řízení, administrativy a ambasadorů. Doložit kapacity, kvalifikaci, obsadit finanční a další otevřené role.",
       "owner": "Odborný tým",
       "schoolIds": [],
       "status": "progress",
@@ -338,7 +350,7 @@
       "due": null,
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "V029: tabulka rolí a pracovní návrh týmu přijaty. Obsazení, kvalifikace a kapacity čekají na potvrzení.",
+      "evidence": "V030: doručen jmenovitý návrh týmu a měsíčních kapacit.",
       "dependsOn": []
     },
     {
@@ -476,7 +488,7 @@
       "due": "2026-12-18",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "V029: pracovní plán a rozpočet přijaty. Doklady OA Vlašim, další podpisy a potvrzení systému zůstávají otevřené.",
+      "evidence": "V030: zpřesněn tým a rozpočet. Otevřené doklady Vlašimi, podpisy a stav ISKP.",
       "dependsOn": [
         "t-chotysany",
         "t-budget",
@@ -969,15 +981,15 @@
     },
     {
       "name": "Realizační tým",
-      "earned": 5,
+      "earned": 7,
       "max": 10,
-      "note": "Přijat plán týmu; zbývá doložit obsazení, kvalifikaci a kapacity."
+      "note": "Jmenovitý návrh vedení, administrativy a ambasadorů s kapacitami. Obsazení, kvalifikace a schválení kapacit zbývají."
     },
     {
       "name": "Rozpočet a ekonomická proveditelnost",
       "earned": 5,
       "max": 15,
-      "note": "Doručen pracovní číselný model, zbývá sjednotit variantu, podíly a ceny."
+      "note": "Pracovní rozpočet přepočten po změnách týmu. Zbývá sjednotit vzdělávání, podíly a doložit náklady."
     },
     {
       "name": "Finální přílohy a podpisy",
@@ -1031,7 +1043,7 @@
         "end": "2026-12-18",
         "status": "progress",
         "kind": "proposal",
-        "note": "Pracovní rozpočet doručen 17. 12.; sjednotit účast, rozsah, nákupy a partnerské podíly.",
+        "note": "V030: pracovní rozpočet přepočten. Sjednotit počty, rozsah a školní podíly.",
         "taskIds": [
           "t-budget",
           "t-economy"
@@ -1044,7 +1056,7 @@
         "end": "2026-12-18",
         "status": "progress",
         "kind": "proposal",
-        "note": "Přijat pracovní týmový sešit. Potvrdit obsazení, kapacitu a kvalifikace.",
+        "note": "V030: jmenovitý návrh a kapacity jsou v sešitu. Potvrdit obsazení a doklady.",
         "taskIds": [
           "t-team"
         ]
@@ -1160,6 +1172,11 @@
       "date": "2026-12-17",
       "title": "V029: změna sestavy a nové pracovní podklady",
       "description": "OA Vlašim nahrazuje BEAN. Pracovní finanční plán a návrh týmu přijaty. Připravenost 62/100, podání nedoloženo."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "V030: návrh realizačního týmu",
+      "description": "Doručen jmenovitý návrh rolí a přepočtený rozpočet. Doložená připravenost 64/100."
     }
   ],
   "sources": [
