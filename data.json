@@ -6,11 +6,11 @@
     "asOf": "2026-12-18",
     "evidenceAsOf": "2026-12-18",
     "progress": 64,
-    "progressNote": "Manažerský odhad 64/100. Doručen jmenovitý návrh týmu a aktualizovaný model rozpočtu. Otevřené jsou potvrzení týmu, audit a doklady Vlašimi, účastníci, podpisy a ISKP.",
+    "progressNote": "Manažerský odhad 64/100. K potvrzení jsou účast OA Vlašim, obsazení týmu, rozsah vybavení a oprávnění v ISKP. Podání zatím nedoloženo.",
     "internalDeadline": "2026-12-18",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V030",
+    "sourceVersion": "V031",
     "applicationHash": "176JF5",
     "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
   },
@@ -281,7 +281,7 @@
       "due": "2026-12-18",
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "V029: sestava s OA Vlašim potvrzena uživatelem. Audit, souhlas a změna v ISKP dosud nedoloženy.",
+      "evidence": "V031: OA Vlašim je v aktuální sestavě. Tým čeká na doložení účasti, auditu a souhlasu.",
       "dependsOn": []
     },
     {
@@ -303,7 +303,7 @@
     {
       "id": "t-budget",
       "title": "Sjednotit pracovní rozpočet a podíly škol",
-      "description": "Vybrat variantu vzdělávání, přepočítat B.8, počty zařízení, licence a sdílenou sestavu KPR. Sjednotit podíly škol a doložit ceny.",
+      "description": "Vybrat variantu vzdělávání, přepočítat B.8, počty zařízení, licence a sdílenou sestavu KPR. Sjednotit podíly škol a doložit ceny. Uzavřít, zda ve zvolené variantě bude sestava KPR.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany",
@@ -342,7 +342,7 @@
     {
       "id": "t-team",
       "title": "Dodat úplný personální balík",
-      "description": "Potvrdit navržené obsazení řízení, administrativy a ambasadorů. Doložit kapacity, kvalifikaci, obsadit finanční a další otevřené role.",
+      "description": "Potvrdit navržené obsazení řízení, administrativy a ambasadorů. Doložit kapacity, kvalifikaci, obsadit finanční a další otevřené role. Potvrdit obsazení bezpečnostní a finanční role a jejich kvalifikaci.",
       "owner": "Odborný tým",
       "schoolIds": [],
       "status": "progress",
@@ -356,7 +356,7 @@
     {
       "id": "t-system",
       "title": "Doložit stav ISKP a oprávnění k podání",
-      "description": "HASH 176JF5 sdělen týmem. Zbývá doložit export nebo obrazovku aktuální žádosti, stav, přístupy a oprávněného signatáře i podávající osobu. HASH není důkazem finalizace nebo podání. Zkontrolovat zápis OA Vlašim a vyřazení BEAN v žádosti.",
+      "description": "HASH 176JF5 sdělen týmem. Zbývá doložit export nebo obrazovku aktuální žádosti, stav, přístupy a oprávněného signatáře i podávající osobu. HASH není důkazem finalizace nebo podání. Zkontrolovat zápis OA Vlašim a vyřazení BEAN v žádosti. Ověřit, kdo může dokončit přípravu žádosti, podepsat ji a podat.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
@@ -1177,6 +1177,11 @@
       "date": "2026-12-18",
       "title": "V030: návrh realizačního týmu",
       "description": "Doručen jmenovitý návrh rolí a přepočtený rozpočet. Doložená připravenost 64/100."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "V031: upřesněny otevřené body",
+      "description": "K potvrzení účast OA Vlašim, obsazení rolí, rozsah vybavení a oprávnění k podání. Připravenost 64/100."
     }
   ],
   "sources": [
