@@ -2,17 +2,19 @@
   "project": {
     "title": "AI škola 360°",
     "subtitle": "Příprava společné žádosti šesti škol ve výzvě Poradím se s AI",
-    "status": "Revize podkladů žadatele",
-    "asOf": "2026-12-21",
-    "evidenceAsOf": "2026-12-21",
-    "progress": 78,
-    "progressNote": "Manažerský odhad 78/100. Balík žadatele je v připomínkách. Následuje uzavření rozpočtu, partnerské přílohy a podpisy, kontrola ISKP21+ a podání.",
+    "status": "Dokumentace odeslána k odsouhlasení a podpisům",
+    "asOf": "2026-12-23",
+    "evidenceAsOf": "2026-12-23",
+    "progress": 88,
+    "progressNote": "Dokumentace všech šesti škol je připravená, zkontrolovaná a odeslaná koordinátorům jako jednotlivé přílohy. Čekáme na schválení a skutečné podpisy.",
     "internalDeadline": "2026-12-30",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V032",
-    "applicationHash": "176JF5",
-    "hashEvidence": "Sdělen týmem a uveden v nových školních formulářích; podání systému nedokládá."
+    "sourceVersion": "V033",
+    "applicationHash": "17Anr3",
+    "hashEvidence": "Nový identifikátor potvrzen týmem; stejný údaj je ve všech aktuálních čistopisech. Podání zatím není doloženo.",
+    "progressAfterApproval": 95,
+    "remainingNote": "Zbývá 7 bodů za schválení a podpisy a 5 bodů za systém, závěrečnou kontrolu a podání. Procenta vyjadřují přípravu žádosti, ne pravděpodobnost podpory."
   },
   "milestones": [
     {
@@ -127,7 +129,6 @@
       "kind": "history",
       "summary": "OA Vlašim zařazena místo BEAN. Předány pracovní rozpočet, projektový plán a návrh týmu.",
       "taskIds": [
-        "t-vlasim",
         "t-budget",
         "t-team"
       ]
@@ -147,14 +148,28 @@
     {
       "id": "m-review",
       "date": "2026-12-23",
-      "title": "Připomínky a uzavření podkladů žadatele",
-      "summary": "Navržený termín pro revizi, rozpočet a údaje pro školní balíky.",
+      "title": "Dokumentace dokončena a odeslána",
+      "summary": "23. 12.: šest aktuálních školních balíků předáno koordinátorům, jednotlivé přílohy bez ZIPů. Provedeny obsahové, výpočtové a vizuální kontroly. Nové podpisy se očekávají.",
       "taskIds": [
         "t-chotysany",
         "t-budget"
       ],
+      "status": "done",
+      "kind": "history"
+    },
+    {
+      "id": "m-v033",
+      "date": "2026-12-23",
+      "title": "V033: připravenost 88 %",
       "status": "active",
-      "kind": "plan"
+      "kind": "history",
+      "summary": "Nově započtena dokončená a ověřená dokumentace. K odsouhlasení a podpisům zbývá 7 bodů; k systému, závěrečné kontrole a podání 5 bodů. Výhled po schválení a podpisech je 95 %.",
+      "taskIds": [
+        "t-chotysany",
+        "t-budget",
+        "t-school-signatures",
+        "t-system"
+      ]
     },
     {
       "id": "m-partners",
@@ -194,8 +209,8 @@
   "tasks": [
     {
       "id": "t-distribution",
-      "title": "Distribuce školních formulářů",
-      "description": "Připravit a rozeslat šest školních balíků. Distribuce je dokončená; neznamená návrat podepsaných dokumentů.",
+      "title": "Odeslat šest aktuálních školních balíků",
+      "description": "Jedna škola, jeden e-mail s jednotlivými soubory bez ZIPu. Všechny zprávy byly odeslány třem interním koordinátorům; partnerské školy nejsou přímými adresáty.",
       "owner": "Náš tým",
       "schoolIds": [
         "chotysany",
@@ -207,10 +222,10 @@
       ],
       "status": "done",
       "priority": "normal",
-      "due": "2026-12-06",
+      "due": "2026-12-23",
       "dueKind": "internal",
       "phase": "Podklady",
-      "evidence": "V018: šest školních balíků odesláno.",
+      "evidence": "23. 12.: šest odeslaných zpráv a 93 příloh zpětně ověřeno. Odeslání není schválením ani novým podpisem.",
       "dependsOn": []
     },
     {
@@ -229,40 +244,40 @@
     },
     {
       "id": "t-vlasim",
-      "title": "Doklady pátého finančního partnera",
-      "description": "Sladit zapojené druhy školy, doložit počty a podepsaný souhlas.",
+      "title": "Zapracovat vstupy Louňovic",
+      "description": "Vstupní údaje Louňovic převedeny do analýzy a úplných školních příloh. V této žádosti je zapojena doložená ZŠ; MŠ bez doloženého počtu není součástí aktuálního návrhu.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "partner-5"
       ],
-      "status": "progress",
-      "priority": "critical",
-      "due": "2026-12-29",
+      "status": "done",
+      "priority": "normal",
+      "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "Audit a role evidovány. Chybí úplné přílohy a rozpad účasti.",
+      "evidence": "Potvrzené vstupy, D048 a předvyplněné D050/D051/D052/D054/D056 jsou součástí současného balíku.",
       "dependsOn": []
     },
     {
       "id": "t-chotysany",
-      "title": "Zapracovat připomínky k přílohám žadatele",
-      "description": "Uzavřít revizi hlavního popisu, týmu, rozpočtu a prohlášení.",
-      "owner": "Náš tým",
+      "title": "Schválit balík žadatele",
+      "description": "Přečíst a schválit aktuální šestnáctisouborový balík. D047 vyžaduje nový podpis; D045 je převzata beze změny s evidovanou výhradou. Ostatní Wordy a Excely se obsahově schvalují.",
+      "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
       ],
       "status": "progress",
-      "priority": "normal",
-      "due": "2026-12-23",
+      "priority": "critical",
+      "due": "2026-12-27",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "Aktualizovaný balík byl rozeslán projektovému týmu k připomínkám.",
+      "evidence": "23. 12.: balík předán koordinátorům, D048 včetně opravy Karlova a aktuálního identifikátoru. Nový podpis D047 dosud není potvrzen.",
       "dependsOn": []
     },
     {
       "id": "t-budget",
-      "title": "Uzavřít rozpočet a podíly škol",
-      "description": "Potvrdit rozsah a ceny licencí a techniky, účtování a finanční podíly partnerů.",
+      "title": "Schválit hotový návrh rozpočtu",
+      "description": "Potvrdit již vyplněný rozsah, sazby, ceny, vlastní zdroje, podíly škol a účetní zařazení nákupů. Návrh je propočtený; přiměřenost nákladů není prokázána samotnou kalkulačkou.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany",
@@ -274,16 +289,16 @@
       ],
       "status": "progress",
       "priority": "critical",
-      "due": "2026-12-23",
+      "due": "2026-12-27",
       "dueKind": "proposal",
       "phase": "Finance",
-      "evidence": "Pracovní rozpočet je přepočten a předán k revizi.",
+      "evidence": "D046, D049, D048 a rozpočtový komentář jsou vzájemně sjednocené a předané k odsouhlasení.",
       "dependsOn": []
     },
     {
       "id": "t-economy",
-      "title": "Doložit ekonomickou proveditelnost",
-      "description": "Doložit vlastní zdroje, peněžní tok a způsobilost nákladů.",
+      "title": "Potvrdit ekonomické předpoklady",
+      "description": "Potvrdit skutečné zajištění vlastních zdrojů, přiměřenost administrativní kapacity, cenové podklady, neinvestiční zařazení techniky a mzdové předpoklady podle skutečných souběhů.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
@@ -293,29 +308,29 @@
       "due": "2026-12-29",
       "dueKind": "proposal",
       "phase": "Finance",
-      "evidence": "K dispozici je pracovní komentář, finální doklady dosud otevřené.",
+      "evidence": "Výkazy obratu přiloženy, modelové náklady spočítané. Odpovědné schválení a zajištění vlastních prostředků se očekává.",
       "dependsOn": [
         "t-budget"
       ]
     },
     {
       "id": "t-team",
-      "title": "Uzavřít realizační tým",
-      "description": "Potvrdit sazby a pracovní režim odborných rolí.",
+      "title": "Dokončit návrh týmu a kapacit",
+      "description": "Role, kapacity, DPP, odměny a harmonogram jsou vyplněné v D046; CV bezpečnostního experta je přiložené. Schválení návrhu je zahrnuto v odsouhlasení žadatelem a rozpočtu.",
       "owner": "Odborný tým",
       "schoolIds": [],
-      "status": "progress",
-      "priority": "critical",
+      "status": "done",
+      "priority": "normal",
       "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Podklady",
-      "evidence": "Jmenovitý návrh a harmonogram jsou sladěny s rozpočtem.",
+      "evidence": "23. 12.: D046 a mzdový plán nativně přepočteny a zkontrolovány; úplný návrh předán k odsouhlasení.",
       "dependsOn": []
     },
     {
       "id": "t-system",
-      "title": "Ověřit ISKP21+ a oprávnění",
-      "description": "Ověřit sestavu, podpisová oprávnění a získat standardní export pro komentář k rozpočtu.",
+      "title": "Dokončit žádost 17Anr3 v ISKP21+",
+      "description": "Vložit konečné údaje a přílohy, vytvořit systémová prohlášení a standardní export rozpočtu s komentářem, ověřit oprávnění a konzistenci celé žádosti.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
@@ -325,32 +340,29 @@
       "due": "2026-12-29",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "HASH je znám, finální stav systému dosud nedoložen.",
+      "evidence": "Nový identifikátor 17Anr3 potvrzen týmem. Konečný export a skutečné podání zatím nejsou doložené.",
       "dependsOn": []
     },
     {
       "id": "t-teplysovice",
-      "title": "Opravit podklady Teplýšovic",
-      "description": "Opravit prohlášení o veřejné podpoře a kontakt v souhlasu. Doplnit partnerský dokument.",
+      "title": "Připravit opravené přílohy Teplýšovic",
+      "description": "Kontakt v D050, relevantní prohlášení a identifikátor v D056 jsou opravené; D054 má vyplněný školní podíl. Získání podpisů zajišťuje společný podpisový úkol.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "teplysovice"
       ],
-      "status": "progress",
-      "priority": "high",
-      "due": "2026-12-29",
+      "status": "done",
+      "priority": "normal",
+      "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Podpisy",
-      "evidence": "ZŠ i MŠ jsou uvedeny v pracovním plánu.",
-      "dependsOn": [
-        "t-system",
-        "t-budget"
-      ]
+      "evidence": "23. 12.: úplný šestnáctisouborový balík odeslán koordinátorům. Nové čistopisy nejsou dosud podepsané.",
+      "dependsOn": []
     },
     {
       "id": "t-participants",
-      "title": "Doložit počty podle IZO",
-      "description": "Sladit součty po druzích škol a plán dokončení podpory.",
+      "title": "Sjednotit školy a účastníky podle IZO",
+      "description": "Finální sestava obsahuje šest organizací, osm zapojených IZO a 118 plánovaných účastníků. ZŠ a MŠ jsou rozlišeny podle skutečného návrhu účasti.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "chotysany",
@@ -360,28 +372,28 @@
         "lukavec",
         "karlov"
       ],
-      "status": "progress",
-      "priority": "high",
+      "status": "done",
+      "priority": "normal",
       "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "Součet za šest škol je potvrzen týmem, zbývá rozpad.",
+      "evidence": "D048 a přehled škol z 23. 12. mají shodné počty; Louňovice jsou zahrnuty pouze doloženou ZŠ.",
       "dependsOn": [
         "t-vlasim"
       ]
     },
     {
       "id": "t-products",
-      "title": "Uzavřít výstupy a indikátory",
-      "description": "Určit doložitelné produkty a rozlišit účast v projektu a v jednotlivých aktivitách.",
+      "title": "Dokončit návrh výstupů a indikátorů",
+      "description": "V D048 je rozlišen plán 172 produktů, školní výstupy a individuální produkty A7. Evidence účasti a reporty A8 se samy nepočítají jako další produkty.",
       "owner": "Odborný tým",
       "schoolIds": [],
-      "status": "progress",
-      "priority": "high",
+      "status": "done",
+      "priority": "normal",
       "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "Hlavní popis obsahuje pracovní inventář výstupů.",
+      "evidence": "23. 12.: provázány aktivity A2/A3/A4/A6/A7/A8, šest pilotních pedagogů A4 a indikátory. Skutečné vykázání je budoucí realizační úkol.",
       "dependsOn": [
         "t-participants"
       ]
@@ -389,7 +401,7 @@
     {
       "id": "t-goals",
       "title": "Dokončit harmonogram vzdělávání",
-      "description": "Rozplánovat skupiny, společné a individuální bloky a způsob evidence.",
+      "description": "Sjednoceno 24 měsíců projektu a 18 měsíců placené výuky a přístupů, skupiny, společná a individuální část i metodická práce během léta 2028.",
       "owner": "Odborný tým",
       "schoolIds": [
         "chotysany",
@@ -399,12 +411,12 @@
         "lukavec",
         "karlov"
       ],
-      "status": "progress",
-      "priority": "high",
+      "status": "done",
+      "priority": "normal",
       "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "Pracovní harmonogram aktivit a týmu je sjednocen.",
+      "evidence": "D046, D048 a harmonogram jsou po křížové a vizuální kontrole shodné. Rozsahy platí za celý projekt, nikoli každoročně.",
       "dependsOn": [
         "t-team",
         "t-participants"
@@ -412,8 +424,8 @@
     },
     {
       "id": "t-school-signatures",
-      "title": "Připravit balíky a získat podpisy pěti škol",
-      "description": "Po revizi podkladů žadatele dopracovat přílohy po školách, rozeslat je k podpisu a převzít úplná vyhotovení.",
+      "title": "Převzít schválení a nové podpisy škol",
+      "description": "Po seznámení s konečnou odpovídající žádostí získat všechna nová prohlášení a souhlasy, ověřit jejich úplnost a aktuální datum. Existující podepsané originály neměnit.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "teplysovice",
@@ -422,24 +434,21 @@
         "lukavec",
         "karlov"
       ],
-      "status": "blocked",
+      "status": "progress",
       "priority": "critical",
       "due": "2026-12-29",
       "dueKind": "proposal",
       "phase": "Podpisy",
-      "evidence": "Starší souhlasy a prohlášení jsou zčásti doložené, finální partnerské balíky čekají na revizi a částky.",
+      "evidence": "23. 12.: všech šest školních balíků má úplná návrhová pole a je u koordinátorů. Nové podpisy se očekávají.",
       "dependsOn": [
-        "t-vlasim",
         "t-budget",
-        "t-system",
-        "t-goals",
-        "t-teplysovice"
+        "t-chotysany"
       ]
     },
     {
       "id": "t-final",
       "title": "Provést finální kontrolu v ISKP21+",
-      "description": "Sjednotit rozpočet, výstupy a podepsané přílohy s údaji v systému.",
+      "description": "Zkontrolovat finální obsah, rozpočet, všechny přílohy, data, oprávnění a podpisy proti skutečnému stavu ISKP21+. Vyřešit případné konkrétní připomínky, včetně evidované formální výhrady D045.",
       "owner": "Náš tým",
       "schoolIds": [],
       "status": "blocked",
@@ -447,7 +456,7 @@
       "due": "2026-12-29",
       "dueKind": "proposal",
       "phase": "Podání",
-      "evidence": "Kontrola navazuje na revizi žadatele a vrácení školních příloh.",
+      "evidence": "Dokumentace je připravena; konečná kontrola naváže na schválení, podpisy a systémový export.",
       "dependsOn": [
         "t-chotysany",
         "t-budget",
@@ -498,28 +507,28 @@
     },
     {
       "id": "t-audit-followup",
-      "title": "Přenést aktuální školní podklady",
-      "description": "Sladit finální počty a přílohy s rozpočtem a podáním.",
+      "title": "Zapracovat aktuální školní analýzy",
+      "description": "Školní údaje a opravené formulace Karlova jsou přeneseny do společného D048 a všech distribučních kopií.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "karlov",
         "lukavec",
         "teplysovice"
       ],
-      "status": "progress",
-      "priority": "high",
+      "status": "done",
+      "priority": "normal",
       "due": "2026-12-23",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "Podklady škol zpracovány do pracovního popisu.",
+      "evidence": "23. 12.: všech sedm kopií D048 shodných, 34 stran, bez pracovního zvýraznění. Připomínka k nesrozumitelným větám Karlova opravena.",
       "dependsOn": [
         "t-audits-received"
       ]
     },
     {
       "id": "t-karlov-d056",
-      "title": "Karlov: opravený podepsaný D056 s HASHem",
-      "description": "Dvě nové stránky D056 v2 tvoří úplné prohlášení s HASHem 176JF5 a podpisem. Nahrazuje starší verzi bez HASHu. Tento konkrétní dokument znovu nevyžadovat.",
+      "title": "Karlov: archivovat dříve podepsaný D056",
+      "description": "Původní D056 se starším identifikátorem je doložen v historii. Aktuální žádost 17Anr3 má nový čistopis D056 k novému podpisu; starý podpis se na něj nepřenáší.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "karlov"
@@ -529,7 +538,7 @@
       "due": "2026-12-10",
       "dueKind": "internal",
       "phase": "Podpisy",
-      "evidence": "V025: obě nové stránky vizuálně zkontrolovány; HASH a podpis přítomny.",
+      "evidence": "Historický podepsaný originál zůstává neměněný. Získání současného podpisu patří do společného podpisového úkolu.",
       "dependsOn": []
     }
   ],
@@ -540,8 +549,8 @@
       "role": "Žadatelská škola",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Pracovní balík žadatele je po sjednocení dokumentů v připomínkách.",
-      "nextStep": "Zapracovat připomínky, potvrdit přílohy, podpisy a systémový export.",
+      "summary": "Úplný balík 16 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-chotysany",
         "t-budget",
@@ -552,16 +561,44 @@
       "documentChecks": [
         {
           "id": "D045",
-          "title": "D045 – doložený formulář",
+          "title": "D045 – převzatý podepsaný originál",
           "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
-          "taskId": "t-chotysany"
+          "evidence": "Uzavřeno uživatelem; originál neměněn. Evidovaná formální výhrada zůstává pro závěrečnou kontrolu.",
+          "taskId": "t-final"
         },
         {
           "id": "D047",
-          "title": "D047 – prohlášení žadatele",
+          "title": "D047 – nový podpis žadatele",
           "status": "partial",
-          "evidence": "Úplný předvyplněný formulář je ke kontrole, finální podpis se eviduje samostatně.",
+          "evidence": "Úplný čistopis s 17Anr3 a datem 23. 12. je odeslaný. Nový podpis se očekává.",
+          "taskId": "t-chotysany"
+        },
+        {
+          "id": "D046",
+          "title": "D046 – návrh týmu a mzdový plán",
+          "status": "partial",
+          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "taskId": "t-chotysany"
+        },
+        {
+          "id": "D048",
+          "title": "D048 – popis projektu",
+          "status": "partial",
+          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "taskId": "t-chotysany"
+        },
+        {
+          "id": "D049",
+          "title": "D049 – kalkulačka administrativy",
+          "status": "partial",
+          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "taskId": "t-chotysany"
+        },
+        {
+          "id": "proofs",
+          "title": "CV a doklady žadatele",
+          "status": "done",
+          "evidence": "Schválené CV, podepsaný souhlas zřizovatele, doklady AI 2025 a výkazy obratu jsou přiložené.",
           "taskId": "t-chotysany"
         }
       ]
@@ -572,8 +609,8 @@
       "role": "Finanční partner",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Dřívější čtyři podepsané formuláře s opravami. Nový audit: 16 pedagogů, 12 plánovaných účastníků; bezpečná pravidla a lidská kontrola jako potřeba.",
-      "nextStep": "Opravit D056 s HASHem a kontakt D050, doplnit D054 nebo D053; objasnit techniku a promítnout potřeby do cílů.",
+      "summary": "Úplný balík 16 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-teplysovice",
         "t-budget",
@@ -584,38 +621,38 @@
       "documentChecks": [
         {
           "id": "D050",
-          "title": "D050 – souhlas školy",
+          "title": "D050 – Souhlas školy",
           "status": "partial",
-          "evidence": "Podepsaný dokument přijat, finanční partner. Opravit kontaktní údaj novým řádně podepsaným dokumentem.",
-          "taskId": "t-teplysovice"
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         },
         {
           "id": "D051",
-          "title": "D051 – čestné prohlášení partnera",
-          "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
-          "taskId": "t-teplysovice"
+          "title": "D051 – Čestné prohlášení partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         },
         {
           "id": "D052",
-          "title": "D052 – přijatelnost partnera",
+          "title": "D052 – Přijatelnost partnera",
           "status": "partial",
-          "evidence": "Podepsaný dokument přijat; zkontrolovat relevanci označených voleb.",
-          "taskId": "t-teplysovice"
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D054",
+          "title": "D054 – Principy partnerství",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         },
         {
           "id": "D056",
-          "title": "D056 – veřejná podpora partnera",
+          "title": "D056 – Veřejná podpora partnera",
           "status": "partial",
-          "evidence": "Podepsaný dokument přijat bez HASH. Opravit nebo znovu vydat s HASH 176JF5; neupravovat podepsaný sken za signatáře.",
-          "taskId": "t-teplysovice"
-        },
-        {
-          "id": "FIN",
-          "title": "D054 nebo D053 – finanční partnerství",
-          "status": "missing",
-          "evidence": "Doklad nedoložen; uzavřít finanční částky a skutečný stav partnerství.",
-          "taskId": "t-teplysovice"
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         }
       ]
     },
@@ -625,8 +662,8 @@
       "role": "Finanční partner",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Podepsané D050/D051/D052 přijaty. Finanční partner, zapojena ZŠ. U D052 zkontrolovat relevanci prohlášení o zřizovateli.",
-      "nextStep": "Dodat D056 s HASHem 176JF5 a D054 nebo D053; uzavřít počet účastníků a finanční podíl.",
+      "summary": "Úplný balík 15 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-budget",
         "t-participants",
@@ -636,49 +673,49 @@
       "documentChecks": [
         {
           "id": "D050",
-          "title": "D050 – souhlas školy",
+          "title": "D050 – Souhlas školy",
           "status": "done",
-          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "evidence": "Podepsaný originál z 8. 12. přiložen beze změny; nový podpis nepožadujeme.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D051",
-          "title": "D051 – čestné prohlášení partnera",
-          "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
+          "title": "D051 – Čestné prohlášení partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D052",
-          "title": "D052 – přijatelnost partnera",
+          "title": "D052 – Přijatelnost partnera",
           "status": "partial",
-          "evidence": "Podepsaný dokument přijat; ověřit relevanci voleb týkajících se zřizovatele.",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D054",
+          "title": "D054 – Principy partnerství",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D056",
-          "title": "D056 – veřejná podpora partnera",
-          "status": "missing",
-          "evidence": "Dodat dokument s HASH 176JF5.",
-          "taskId": "t-school-signatures"
-        },
-        {
-          "id": "FIN",
-          "title": "D054 nebo D053 – finanční partnerství",
-          "status": "missing",
-          "evidence": "Relevantní prohlášení nebo uzavřená smlouva zatím nedoloženy. Nutné reálné částky z rozpočtu.",
+          "title": "D056 – Veřejná podpora partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         }
       ]
     },
     {
       "id": "partner-5",
-      "name": "Pátý spolupracující partner",
-      "role": "Finanční partner",
+      "name": "ZŠ a MŠ Louňovice pod Blaníkem",
+      "role": "Finanční partner – zapojena ZŠ",
       "analysis": "done",
-      "documents": "missing",
-      "summary": "Aktuální sestava se změnila. Audit pátého partnera je převzat, přílohy a rozpad účasti se uzavírají.",
-      "nextStep": "Sladit zapojené druhy školy, finanční podíl a řádně podepsané přílohy.",
+      "documents": "partial",
+      "summary": "Úplný balík 16 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají. Návrh zahrnuje doloženou ZŠ a 20 účastníků, nikoli MŠ bez doloženého počtu.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-vlasim",
         "t-participants",
@@ -686,25 +723,39 @@
       ],
       "documentChecks": [
         {
-          "id": "audit",
-          "title": "Audit potřeb školy",
-          "status": "done",
-          "evidence": "Vstupní audit byl převzat.",
-          "taskId": "t-vlasim"
-        },
-        {
           "id": "D050",
-          "title": "D050 – souhlas školy",
-          "status": "missing",
-          "evidence": "Podepsaný souhlas dosud nedoložen.",
-          "taskId": "t-vlasim"
+          "title": "D050 – Souhlas školy",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         },
         {
-          "id": "role",
-          "title": "Přílohy podle role",
-          "status": "missing",
-          "evidence": "Role potvrzena týmem. Finální podíl a podpisy zbývají.",
-          "taskId": "t-vlasim"
+          "id": "D051",
+          "title": "D051 – Čestné prohlášení partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D052",
+          "title": "D052 – Přijatelnost partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D054",
+          "title": "D054 – Principy partnerství",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D056",
+          "title": "D056 – Veřejná podpora partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
         }
       ]
     },
@@ -714,8 +765,8 @@
       "role": "Finanční partner",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Podepsané D050/D051/D052 a nový audit. Aktuálně 20 pedagogů, 15 plánovaných účastníků. Označenou opravu auditu je potřeba dokončit.",
-      "nextStep": "D056 s HASHem, D054 nebo D053; upřesnit 10 zařízení vs školní přístupy a přenést nové údaje.",
+      "summary": "Úplný balík 15 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-budget",
         "t-participants",
@@ -726,37 +777,37 @@
       "documentChecks": [
         {
           "id": "D050",
-          "title": "D050 – souhlas školy",
+          "title": "D050 – Souhlas školy",
           "status": "done",
-          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "evidence": "Podepsaný originál z 8. 12. přiložen beze změny; nový podpis nepožadujeme.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D051",
-          "title": "D051 – čestné prohlášení partnera",
-          "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
+          "title": "D051 – Čestné prohlášení partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D052",
-          "title": "D052 – přijatelnost partnera",
-          "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
+          "title": "D052 – Přijatelnost partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D054",
+          "title": "D054 – Principy partnerství",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D056",
-          "title": "D056 – veřejná podpora partnera",
-          "status": "missing",
-          "evidence": "Dodat dokument s HASH 176JF5.",
-          "taskId": "t-school-signatures"
-        },
-        {
-          "id": "FIN",
-          "title": "D054 nebo D053 – finanční partnerství",
-          "status": "missing",
-          "evidence": "Doklad nedoložen; nejprve uzavřít skutečné finanční částky a stav partnerství.",
+          "title": "D056 – Veřejná podpora partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         }
       ]
@@ -767,8 +818,8 @@
       "role": "Finanční partner",
       "analysis": "done",
       "documents": "partial",
-      "summary": "D050/D051 a nově úplný podepsaný D056 v2 s HASHem doloženy. Audit nově potvrzen školou; 72 pedagogů, nejméně 36 plánovaných účastníků.",
-      "nextStep": "Dodat D052 a D054 nebo D053. Cíleně doplnit B3, hlavní volby D2/D3 a dohodnout měření. D056 ani potvrzení auditu znovu nevyžadovat.",
+      "summary": "Úplný balík 15 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají. Plán 36 z 72 pedagogů je přesná polovina bez početní rezervy.",
+      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
       "taskIds": [
         "t-budget",
         "t-system",
@@ -780,37 +831,37 @@
       "documentChecks": [
         {
           "id": "D050",
-          "title": "D050 – souhlas školy",
+          "title": "D050 – Souhlas školy",
           "status": "done",
-          "evidence": "Podepsaný dokument přijat, finanční partner.",
+          "evidence": "Podepsaný originál z 8. 12. přiložen beze změny; nový podpis nepožadujeme.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D051",
-          "title": "D051 – čestné prohlášení partnera",
-          "status": "done",
-          "evidence": "Podepsaný dokument přijat.",
+          "title": "D051 – Čestné prohlášení partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D052",
-          "title": "D052 – přijatelnost partnera",
-          "status": "missing",
-          "evidence": "V dostupných podkladech chybí.",
+          "title": "D052 – Přijatelnost partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
+          "taskId": "t-school-signatures"
+        },
+        {
+          "id": "D054",
+          "title": "D054 – Principy partnerství",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         },
         {
           "id": "D056",
-          "title": "D056 v2 – veřejná podpora partnera",
-          "status": "done",
-          "evidence": "Úplný podepsaný dokument s HASH doložen. Nevyžadovat znovu.",
-          "taskId": "t-karlov-d056"
-        },
-        {
-          "id": "FIN",
-          "title": "D054 nebo D053 – finanční partnerství",
-          "status": "missing",
-          "evidence": "Doklad zatím nedoložen; nutné skutečné částky rozpočtu.",
+          "title": "D056 – Veřejná podpora partnera",
+          "status": "partial",
+          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
           "taskId": "t-school-signatures"
         }
       ]
@@ -819,10 +870,10 @@
   "risks": [
     {
       "id": "r-finance",
-      "title": "Rozpočet čeká na sjednocení",
+      "title": "Schválení a přiměřenost rozpočtu",
       "severity": "critical",
-      "impact": "Pracovní modely používají různé počty účastníků a rozdílný rozsah vzdělávání.",
-      "mitigation": "Vybrat variantu a sladit B.8, nákupy, podíly, vlastní zdroje a peněžní tok.",
+      "impact": "Úplný propočet není sám o sobě potvrzením účelnosti cen, kapacit ani zajištění vlastních zdrojů.",
+      "mitigation": "Odsouhlasit již zpracovaný návrh, věcně obhájit administrativní kapacitu a nákupy, potvrdit účetní a mzdové předpoklady.",
       "taskIds": [
         "t-budget",
         "t-economy"
@@ -830,10 +881,10 @@
     },
     {
       "id": "r-vlasim",
-      "title": "Přílohy pátého partnera",
+      "title": "Návrat podpisů Louňovic",
       "severity": "critical",
-      "impact": "Chybějící údaje o rozsahu účasti mohou změnit přílohy a součty.",
-      "mitigation": "Uzavřít rozpad podle druhu školy a doložit podpisy.",
+      "impact": "Dokumentace je připravena, ale nová prohlášení a souhlas zatím nejsou podepsané.",
+      "mitigation": "Předat připravený balík škole, zajistit odsouhlasení odpovídající žádosti a úplné podpisy.",
       "taskIds": [
         "t-vlasim",
         "t-participants",
@@ -842,10 +893,10 @@
     },
     {
       "id": "r-team",
-      "title": "Neúplný personální balík",
-      "severity": "critical",
-      "impact": "Jeden životopis nedokládá celý tým, odborné kvalifikace a kapacity realizace.",
-      "mitigation": "Dodat obsazení, kvalifikace a úvazky včetně bezpečnostního experta po celou dobu A2.",
+      "title": "Schválení návrhu práce týmu",
+      "severity": "high",
+      "impact": "Hotový návrh rolí nenahrazuje souhlas odpovědných osob a posouzení skutečných pracovních souběhů.",
+      "mitigation": "Potvrdit pracovní rozsah a potřebnost kapacit při schvalování rozpočtu; návrhové role a CV jsou již připravené.",
       "taskIds": [
         "t-team",
         "t-goals"
@@ -853,10 +904,10 @@
     },
     {
       "id": "r-signatures",
-      "title": "Neúplné školní přílohy",
+      "title": "Podpisy k aktuální verzi žádosti",
       "severity": "high",
-      "impact": "Finální partnerské balíky závisejí na uzavření rozpočtu a připomínek.",
-      "mitigation": "Po revizi rozeslat správné přílohy a sledovat návrat každého podpisu.",
+      "impact": "Starší podpisy nejsou automatickým souhlasem s revidovaným obsahem a novým identifikátorem.",
+      "mitigation": "Vrátit nové čistopisy, zkontrolovat datum a úplnost. D051/D054 podepisovat po seznámení s konečnou odpovídající žádostí.",
       "taskIds": [
         "t-teplysovice",
         "t-school-signatures",
@@ -865,10 +916,10 @@
     },
     {
       "id": "r-indicator",
-      "title": "Záměna položek za indikátor",
+      "title": "Udržet plánované zapojení a výstupy",
       "severity": "high",
-      "impact": "Pracovní inventář výstupů nelze automaticky převzít jako indikátor.",
-      "mitigation": "Soupis unikátních způsobilých produktů provázat s účastníky a doklady.",
+      "impact": "Plán 172 produktů a 118 osob musí být při realizaci skutečně splněn. Karlov má 36 z 72 pedagogů bez početní rezervy.",
+      "mitigation": "Sledovat účast i průměrný počet relevantních pedagogů a včas zajistit náhrady s úplným vzděláváním a výstupem.",
       "taskIds": [
         "t-products",
         "t-participants"
@@ -878,8 +929,8 @@
       "id": "r-system",
       "title": "Nedoložený systém a podání",
       "severity": "critical",
-      "impact": "Bez přístupu, oprávnění a stavu žádosti nelze spolehlivě dokončit dokumenty ani podat žádost.",
-      "mitigation": "HASH znám; doložit aktuální stav ISKP a oprávnění. Po skutečném podpisu a podání uložit potvrzení systému.",
+      "impact": "Založení žádosti 17Anr3 není potvrzením jejího podání.",
+      "mitigation": "Dokončit údaje, systémová prohlášení a standardní rozpočtový export, ověřit přílohy a provést elektronické podání.",
       "taskIds": [
         "t-system",
         "t-submit"
@@ -916,57 +967,57 @@
   "workstreams": [
     {
       "name": "Přijatelnost a AI 2025",
-      "earned": 12,
+      "earned": 14,
       "max": 15,
-      "note": "Doklady k AI 2025 k dispozici."
+      "note": "Doklady AI 2025, obratu a právní formy jsou zkontrolované. Jeden bod zůstává na závěrečnou formální kontrolu včetně evidované výhrady v D045."
     },
     {
       "name": "Školy a zapojení",
       "earned": 18,
       "max": 20,
-      "note": "Finální sestava a audity evidovány, část příloh otevřená."
+      "note": "Finální sestava šesti škol a vstupní analýzy jsou zapracované; dva body čekají na potvrzení aktuálních školních závazků."
     },
     {
       "name": "Potřeby, cíle a logika",
-      "earned": 9,
+      "earned": 10,
       "max": 10,
-      "note": "Hlavní popis připraven k revizi."
+      "note": "Návrh potřeb, cílů a logiky je úplně zpracovaný v aktuálním D048. Jde o dokončení návrhu, nikoli schválení poskytovatelem."
     },
     {
       "name": "Aktivity, harmonogram, výstupy a rizika",
-      "earned": 12,
+      "earned": 15,
       "max": 15,
-      "note": "Harmonogram sjednocen, zbývají skupiny a indikátory."
+      "note": "Návrh aktivit, skupin, časů, výstupů, rizik a indikátorů je sjednocený. Celý projekt má 24 měsíců, placený vzdělávací blok 18 měsíců."
     },
     {
       "name": "Realizační tým",
-      "earned": 9,
+      "earned": 10,
       "max": 10,
-      "note": "Jmenovité návrhy hotové, potvrdit sazby a pracovní režim."
+      "note": "Návrh rolí, kapacit, sazeb a pracovních režimů je vyplněný v D046, CV bezpečnostního experta je připravené. Nejde o potvrzení uzavřených pracovních smluv."
     },
     {
       "name": "Rozpočet a ekonomická proveditelnost",
-      "earned": 9,
+      "earned": 12,
       "max": 15,
-      "note": "Pracovní kalkulace hotová, zbývají ceny a podíly."
+      "note": "Úplný propočtený návrh rozpočtu a partnerských podílů je hotový. Tři body zbývají za schválení rozsahu, cenových a účetních předpokladů a vlastních zdrojů."
     },
     {
       "name": "Finální přílohy a podpisy",
       "earned": 8,
       "max": 10,
-      "note": "Balík žadatele v revizi, školní podpisy navazují."
+      "note": "Všech šest balíků má úplné návrhové údaje a bylo odesláno koordinátorům. Dva body zbývají za návrat a kontrolu nových podpisů."
     },
     {
       "name": "ISKP, podpis a podání",
       "earned": 1,
       "max": 5,
-      "note": "HASH znám, finální export a podání nedoložené."
+      "note": "Žádost 17Anr3 je založená. Zbývají údaje v ISKP21+, systémová prohlášení, standardní export rozpočtu, finální kontrola a skutečné podání."
     }
   ],
   "gantt": {
     "start": "2026-12-04",
     "end": "2026-12-30",
-    "note": "Pracovní okna navazují na připomínky žadatele, podpisy škol a kontrolu v ISKP21+. Termíny po svátcích závisejí na dostupnosti signatářů.",
+    "note": "K 23. 12. jsou balíky hotové a předané koordinátorům. Zbývají schválení, podpisy a dokončení ISKP21+. Okna do 29. 12. jsou návrh závislý na dostupnosti lidí o svátcích; podání do 30. 12. ve 14:00.",
     "rows": [
       {
         "id": "g-foundation",
@@ -985,9 +1036,9 @@
         "title": "Školní vstupy",
         "start": "2026-12-05",
         "end": "2026-12-23",
-        "status": "progress",
-        "kind": "proposal",
-        "note": "Uzavřít školní údaje pro balíky.",
+        "status": "done",
+        "kind": "history",
+        "note": "Návrhové podklady jsou dokončené a 23. 12. ověřené v aktuálních odeslaných balících. Souhlasy a podpisy sleduje samostatná fáze.",
         "taskIds": [
           "t-vlasim",
           "t-chotysany",
@@ -999,10 +1050,10 @@
         "id": "g-finance",
         "title": "Rozpočet a ekonomika",
         "start": "2026-12-09",
-        "end": "2026-12-23",
+        "end": "2026-12-27",
         "status": "progress",
         "kind": "proposal",
-        "note": "Zapracovat připomínky k rozpočtu a podílům.",
+        "note": "Propočtený návrh je hotový. Následuje potvrzení rozsahu, cenových a účetních předpokladů a vlastních zdrojů.",
         "taskIds": [
           "t-budget",
           "t-economy"
@@ -1013,9 +1064,9 @@
         "title": "Odborný tým",
         "start": "2026-12-09",
         "end": "2026-12-23",
-        "status": "progress",
-        "kind": "proposal",
-        "note": "Zkontrolovat rozsah a sazby rolí.",
+        "status": "done",
+        "kind": "history",
+        "note": "Návrhové podklady jsou dokončené a 23. 12. ověřené v aktuálních odeslaných balících. Souhlasy a podpisy sleduje samostatná fáze.",
         "taskIds": [
           "t-team"
         ]
@@ -1025,9 +1076,9 @@
         "title": "Cíle a výstupy",
         "start": "2026-12-08",
         "end": "2026-12-23",
-        "status": "progress",
-        "kind": "proposal",
-        "note": "Revize hlavního popisu, rozpis vzdělávání a indikátorů.",
+        "status": "done",
+        "kind": "history",
+        "note": "Návrhové podklady jsou dokončené a 23. 12. ověřené v aktuálních odeslaných balících. Souhlasy a podpisy sleduje samostatná fáze.",
         "taskIds": [
           "t-goals",
           "t-products",
@@ -1036,12 +1087,12 @@
       },
       {
         "id": "g-signatures",
-        "title": "Podpisy a partnerské doklady",
+        "title": "Schválení a podpisy škol",
         "start": "2026-12-23",
         "end": "2026-12-29",
-        "status": "blocked",
+        "status": "progress",
         "kind": "proposal",
-        "note": "Podmíněno schválením podkladů žadatele a dostupností škol.",
+        "note": "Šest balíků je u koordinátorů. Před podpisy uzavřít návrh žadatele a odpovídající celou žádost. Vrácení podpisů zatím není doložené.",
         "taskIds": [
           "t-teplysovice",
           "t-school-signatures",
@@ -1146,6 +1197,11 @@
       "date": "2026-12-21",
       "title": "V032: balík žadatele v připomínkách",
       "description": "Pracovní přílohy jsou sjednocené a předané k revizi. Odhad přípravy 78/100, podpisy a podání čekají."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "V033: hotové balíky, aktuálně 88/100",
+      "description": "Dokončený propočet, cíle, aktivity, tým, přílohy a oprava Karlova. Šest e-mailů s 93 jednotlivými přílohami předáno interním koordinátorům. Nové schválení, podpisy a podání zatím nejsou doložené."
     }
   ],
   "sources": [

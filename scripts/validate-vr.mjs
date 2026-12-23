@@ -21,10 +21,12 @@ for(const task of data.tasks){
  assert.ok(p.items.some(i=>i.detail===task.evidence));
  for(const dep of task.dependsOn||[])assert.ok(p.items.some(i=>i.target===`task:${dep}`));
 }
-assert.equal(data.schools.find(s=>s.id==='karlov').documentChecks.find(d=>d.id==='D056').status,'done');
+assert.equal(data.schools.find(s=>s.id==='karlov').documentChecks.find(d=>d.id==='D056').status,'partial');
 assert.equal(data.schools.find(s=>s.id==='chotysany').documentChecks.find(d=>d.id==='D047').status,'partial');
-assert.equal(data.schools.find(s=>s.id==='partner-5').documentChecks.find(d=>d.id==='D050').status,'missing');
-const raw=JSON.stringify(data);assert.ok(!/25059491|Kuklen|Duhov|Louňov|@|mail\.google|C:\\/.test(raw),'Private or side-project data');
+assert.equal(data.schools.find(s=>s.id==='partner-5').documentChecks.find(d=>d.id==='D050').status,'partial');
+assert.equal(data.schools.find(s=>s.id==='partner-5').name,'ZŠ a MŠ Louňovice pod Blaníkem');
+assert.ok(data.project.progressAfterApproval>=data.project.progress && data.project.progressAfterApproval<=100);
+const raw=JSON.stringify(data);assert.ok(!/25059491|Kuklen|Duhov|@|mail\.google|C:\\/.test(raw),'Private or side-project data');
 for(const filename of ['vr.html','vr.css','vr.js','vr-model.js','vr-scene.js','vendor/three.module.js','vendor/three.core.js','vendor/THREE-LICENSE.txt'])assert.ok((await readFile(new URL('../'+filename,import.meta.url))).length>0);
 const source=await readFile(new URL('../vr-scene.js',import.meta.url),'utf8');
 assert.ok(source.includes("'selectstart'"));assert.ok(source.includes("'immersive-vr'"));
