@@ -21,7 +21,9 @@ for(const task of data.tasks){
  assert.ok(p.items.some(i=>i.detail===task.evidence));
  for(const dep of task.dependsOn||[])assert.ok(p.items.some(i=>i.target===`task:${dep}`));
 }
-assert.equal(data.schools.find(s=>s.id==='karlov').documentChecks.find(d=>d.id==='D056').status,'partial');
+assert.equal(data.schools.find(s=>s.id==='karlov').documents,'done');
+for(const doc of data.schools.find(s=>s.id==='karlov').documentChecks)assert.equal(doc.status,'done');
+assert.equal(data.schools.find(s=>s.id==='chotysany').documentChecks.find(d=>d.id==='D045').status,'partial');
 assert.equal(data.schools.find(s=>s.id==='chotysany').documentChecks.find(d=>d.id==='D047').status,'partial');
 assert.equal(data.schools.find(s=>s.id==='partner-5').documentChecks.find(d=>d.id==='D050').status,'partial');
 assert.equal(data.schools.find(s=>s.id==='partner-5').name,'ZŠ a MŠ Louňovice pod Blaníkem');

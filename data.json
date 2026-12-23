@@ -2,19 +2,19 @@
   "project": {
     "title": "AI škola 360°",
     "subtitle": "Příprava společné žádosti šesti škol ve výzvě Poradím se s AI",
-    "status": "Dokumentace odeslána k odsouhlasení a podpisům",
+    "status": "Karlov vrátil kompletní podpisový balík",
     "asOf": "2026-12-23",
     "evidenceAsOf": "2026-12-23",
-    "progress": 88,
-    "progressNote": "Dokumentace všech šesti škol je připravená, zkontrolovaná a odeslaná koordinátorům jako jednotlivé přílohy. Čekáme na schválení a skutečné podpisy.",
+    "progress": 89,
+    "progressNote": "Karlov má aktuální podpisový balík k žádosti kompletní. Čtyři nové podepsané přílohy byly zkontrolovány; u žadatele a dalších čtyř partnerů zbývají nové podpisy a uzavření schválení.",
     "internalDeadline": "2026-12-30",
     "officialDeadline": "2026-12-30T14:00:00+01:00",
     "start": "2026-12-04",
-    "sourceVersion": "V033",
+    "sourceVersion": "V034",
     "applicationHash": "17Anr3",
     "hashEvidence": "Nový identifikátor potvrzen týmem; stejný údaj je ve všech aktuálních čistopisech. Podání zatím není doloženo.",
     "progressAfterApproval": 95,
-    "remainingNote": "Zbývá 7 bodů za schválení a podpisy a 5 bodů za systém, závěrečnou kontrolu a podání. Procenta vyjadřují přípravu žádosti, ne pravděpodobnost podpory."
+    "remainingNote": "Zbývá 6 bodů za schválení a podpisy a 5 bodů za systém, závěrečnou kontrolu a podání. Jde o manažerský odhad přípravy žádosti, nikoli pravděpodobnost podpory."
   },
   "milestones": [
     {
@@ -161,7 +161,7 @@
       "id": "m-v033",
       "date": "2026-12-23",
       "title": "V033: připravenost 88 %",
-      "status": "active",
+      "status": "done",
       "kind": "history",
       "summary": "Nově započtena dokončená a ověřená dokumentace. K odsouhlasení a podpisům zbývá 7 bodů; k systému, závěrečné kontrole a podání 5 bodů. Výhled po schválení a podpisech je 95 %.",
       "taskIds": [
@@ -169,6 +169,18 @@
         "t-budget",
         "t-school-signatures",
         "t-system"
+      ]
+    },
+    {
+      "id": "m-v034",
+      "date": "2026-12-23",
+      "title": "V034: Karlov podepsán, připravenost 89 %",
+      "status": "active",
+      "kind": "history",
+      "summary": "Čtyři nové dvoustránkové přílohy Karlova zkontrolovány včetně podpisů a aktuálního identifikátoru. Podpisový balík této školy k žádosti je kompletní; ostatní školy a podání se tím neuzavírají.",
+      "taskIds": [
+        "t-karlov-d056",
+        "t-school-signatures"
       ]
     },
     {
@@ -261,7 +273,7 @@
     {
       "id": "t-chotysany",
       "title": "Schválit balík žadatele",
-      "description": "Přečíst a schválit aktuální šestnáctisouborový balík. D047 vyžaduje nový podpis; D045 je převzata beze změny s evidovanou výhradou. Ostatní Wordy a Excely se obsahově schvalují.",
+      "description": "Obsahový souhlas ředitelky je zaznamenaný. Převzít nový podpis opravené D045 a aktuální D047; dokončit ekonomické a systémové ověření.",
       "owner": "Žadatel a ekonom",
       "schoolIds": [
         "chotysany"
@@ -271,7 +283,7 @@
       "due": "2026-12-27",
       "dueKind": "proposal",
       "phase": "Obsah",
-      "evidence": "23. 12.: balík předán koordinátorům, D048 včetně opravy Karlova a aktuálního identifikátoru. Nový podpis D047 dosud není potvrzen.",
+      "evidence": "23. 12.: ředitelka souhlasí s ostatním obsahem. Opravená D045 a aktuální D047 byly doplňujícím e-mailem předány k novému podpisu; jejich návrat zatím není doložen.",
       "dependsOn": []
     },
     {
@@ -425,7 +437,7 @@
     {
       "id": "t-school-signatures",
       "title": "Převzít schválení a nové podpisy škol",
-      "description": "Po seznámení s konečnou odpovídající žádostí získat všechna nová prohlášení a souhlasy, ověřit jejich úplnost a aktuální datum. Existující podepsané originály neměnit.",
+      "description": "Karlov má současné podpisové přílohy k žádosti kompletní. Získat aktuální prohlášení a souhlasy ostatních čtyř partnerů, ověřit úplnost a data; originály neměnit.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "teplysovice",
@@ -439,7 +451,7 @@
       "due": "2026-12-29",
       "dueKind": "proposal",
       "phase": "Podpisy",
-      "evidence": "23. 12.: všech šest školních balíků má úplná návrhová pole a je u koordinátorů. Nové podpisy se očekávají.",
+      "evidence": "23. 12. večer: Karlov D051/D052/D054/D056 přijaty, všechny strany a podpisy zkontrolovány. U ostatních čtyř partnerů nové vratky v této dávce nejsou.",
       "dependsOn": [
         "t-budget",
         "t-chotysany"
@@ -527,18 +539,18 @@
     },
     {
       "id": "t-karlov-d056",
-      "title": "Karlov: archivovat dříve podepsaný D056",
-      "description": "Původní D056 se starším identifikátorem je doložen v historii. Aktuální žádost 17Anr3 má nový čistopis D056 k novému podpisu; starý podpis se na něj nepřenáší.",
+      "title": "Karlov: převzít aktuální podpisový balík",
+      "description": "Převzaty a zkontrolovány celé D051, D052, D054 a D056 s aktuálním identifikátorem. D050 byl podepsaný již dříve. Příprava budoucí smlouvy před právním aktem je samostatná fáze.",
       "owner": "Koordinace škol",
       "schoolIds": [
         "karlov"
       ],
       "status": "done",
       "priority": "high",
-      "due": "2026-12-10",
+      "due": "2026-12-23",
       "dueKind": "internal",
       "phase": "Podpisy",
-      "evidence": "Historický podepsaný originál zůstává neměněný. Získání současného podpisu patří do společného podpisového úkolu.",
+      "evidence": "23. 12.: čtyři ručně podepsané dvoustránkové skeny. D052 s relevantními políčky, D054 odpovídá aktuálním podílům a D056 obsahuje 17Anr3. Starší dokumenty zachovány jako historie.",
       "dependsOn": []
     }
   ],
@@ -549,8 +561,8 @@
       "role": "Žadatelská škola",
       "analysis": "done",
       "documents": "partial",
-      "summary": "Úplný balík 16 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají.",
-      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
+      "summary": "Ředitelka obsahově souhlasí s ostatními podklady. Opravená D045 a aktuální D047 byly 23. 12. předány k novému podpisu; jejich návrat ještě není doložen.",
+      "nextStep": "Vrátit podepsanou opravenou D045 a aktuální D047, dokončit ekonomické ověření a navazující systémové kroky.",
       "taskIds": [
         "t-chotysany",
         "t-budget",
@@ -561,10 +573,10 @@
       "documentChecks": [
         {
           "id": "D045",
-          "title": "D045 – převzatý podepsaný originál",
-          "status": "done",
-          "evidence": "Uzavřeno uživatelem; originál neměněn. Evidovaná formální výhrada zůstává pro závěrečnou kontrolu.",
-          "taskId": "t-final"
+          "title": "D045 – opravený čistopis k novému podpisu",
+          "status": "partial",
+          "evidence": "Poslední dvě nerelevantní políčka jsou v novém čistopisu prázdná. Opravená verze byla předána k novému podpisu; původní PDF zůstává v historii.",
+          "taskId": "t-chotysany"
         },
         {
           "id": "D047",
@@ -577,21 +589,21 @@
           "id": "D046",
           "title": "D046 – návrh týmu a mzdový plán",
           "status": "partial",
-          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "evidence": "Úplný soubor je zkontrolovaný a obsahový souhlas ředitelky je zaznamenaný. Ekonomické předpoklady a ostatní schválení se dokončují ve společných úkolech; samostatný podpis tohoto souboru se nepožaduje.",
           "taskId": "t-chotysany"
         },
         {
           "id": "D048",
           "title": "D048 – popis projektu",
           "status": "partial",
-          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "evidence": "Úplný soubor je zkontrolovaný a obsahový souhlas ředitelky je zaznamenaný. Ekonomické předpoklady a ostatní schválení se dokončují ve společných úkolech; samostatný podpis tohoto souboru se nepožaduje.",
           "taskId": "t-chotysany"
         },
         {
           "id": "D049",
           "title": "D049 – kalkulačka administrativy",
           "status": "partial",
-          "evidence": "Soubor je úplný, zkontrolovaný a předaný ke schválení. Samostatný podpis tohoto souboru se nepožaduje.",
+          "evidence": "Úplný soubor je zkontrolovaný a obsahový souhlas ředitelky je zaznamenaný. Ekonomické předpoklady a ostatní schválení se dokončují ve společných úkolech; samostatný podpis tohoto souboru se nepožaduje.",
           "taskId": "t-chotysany"
         },
         {
@@ -817,9 +829,9 @@
       "name": "ZŠ a MŠ Benešov – Karlov",
       "role": "Finanční partner",
       "analysis": "done",
-      "documents": "partial",
-      "summary": "Úplný balík 15 jednotlivých souborů byl 23. 12. předán koordinátorům. Analýza i návrhové údaje jsou zapracované; obsahové schválení a nové podpisy se očekávají. Plán 36 z 72 pedagogů je přesná polovina bez početní rezervy.",
-      "nextStep": "Přečíst a odsouhlasit aktuální obsah, vrátit příslušné podepsané čistopisy; při změně uvést konkrétní připomínku.",
+      "documents": "done",
+      "summary": "Podpisové přílohy Karlova k aktuální žádosti jsou kompletní: nové D051, D052, D054 a D056 plus již doložený D050. Ověřeno osm nových stran. Plán 36 z 72 pedagogů zůstává přesnou polovinou bez početní rezervy.",
+      "nextStep": "Uchovat podepsané originály a přílohy vložit do žádosti. Před právním aktem naváže smlouva o partnerství a příslušný doklad zřizovatele; při změně obsahu znovu posoudit aktuálnost souhlasu.",
       "taskIds": [
         "t-budget",
         "t-system",
@@ -839,30 +851,30 @@
         {
           "id": "D051",
           "title": "D051 – Čestné prohlášení partnera",
-          "status": "partial",
-          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
-          "taskId": "t-school-signatures"
+          "status": "done",
+          "evidence": "23. 12. 2026: přijat úplný dvoustránkový ručně podepsaný sken; údaje zkontrolovány proti současnému balíku. Nový podpis je doložen.",
+          "taskId": "t-karlov-d056"
         },
         {
           "id": "D052",
           "title": "D052 – Přijatelnost partnera",
-          "status": "partial",
-          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
-          "taskId": "t-school-signatures"
+          "status": "done",
+          "evidence": "23. 12. 2026: přijat úplný dvoustránkový ručně podepsaný sken; údaje zkontrolovány proti současnému balíku. Nový podpis je doložen.",
+          "taskId": "t-karlov-d056"
         },
         {
           "id": "D054",
           "title": "D054 – Principy partnerství",
-          "status": "partial",
-          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
-          "taskId": "t-school-signatures"
+          "status": "done",
+          "evidence": "23. 12. 2026: přijat úplný dvoustránkový ručně podepsaný sken; údaje zkontrolovány proti současnému balíku. Nový podpis je doložen. Potvrzen aktuální rozpočtový podíl.",
+          "taskId": "t-karlov-d056"
         },
         {
           "id": "D056",
           "title": "D056 – Veřejná podpora partnera",
-          "status": "partial",
-          "evidence": "Úplný současný čistopis je připraven a předán koordinátorům. Podpis k této verzi se očekává.",
-          "taskId": "t-school-signatures"
+          "status": "done",
+          "evidence": "23. 12. 2026: přijat úplný dvoustránkový ručně podepsaný sken; údaje zkontrolovány proti současnému balíku. Nový podpis je doložen. Identifikátor 17Anr3 je správně.",
+          "taskId": "t-karlov-d056"
         }
       ]
     }
@@ -907,7 +919,7 @@
       "title": "Podpisy k aktuální verzi žádosti",
       "severity": "high",
       "impact": "Starší podpisy nejsou automatickým souhlasem s revidovaným obsahem a novým identifikátorem.",
-      "mitigation": "Vrátit nové čistopisy, zkontrolovat datum a úplnost. D051/D054 podepisovat po seznámení s konečnou odpovídající žádostí.",
+      "mitigation": "Karlov uzavřen pro současnou verzi příloh. U ostatních čtyř partnerů a žadatele převzít aktuální čistopisy, zkontrolovat datum a úplnost; nepřenášet podpisy na změněný obsah.",
       "taskIds": [
         "t-teplysovice",
         "t-school-signatures",
@@ -969,13 +981,13 @@
       "name": "Přijatelnost a AI 2025",
       "earned": 14,
       "max": 15,
-      "note": "Doklady AI 2025, obratu a právní formy jsou zkontrolované. Jeden bod zůstává na závěrečnou formální kontrolu včetně evidované výhrady v D045."
+      "note": "Doklady AI 2025, obratu a právní formy jsou zkontrolované. Opravená D045 má správná políčka a čeká na nový podpis; jeden bod je vyhrazen závěrečné formální kontrole."
     },
     {
       "name": "Školy a zapojení",
-      "earned": 18,
+      "earned": 18.5,
       "max": 20,
-      "note": "Finální sestava šesti škol a vstupní analýzy jsou zapracované; dva body čekají na potvrzení aktuálních školních závazků."
+      "note": "Finální sestava a analýzy šesti škol jsou zapracované. Karlov potvrdil aktuální spolupráci; potvrzení ostatních čtyř finančních partnerů se ještě dokončuje."
     },
     {
       "name": "Potřeby, cíle a logika",
@@ -1003,9 +1015,9 @@
     },
     {
       "name": "Finální přílohy a podpisy",
-      "earned": 8,
+      "earned": 8.5,
       "max": 10,
-      "note": "Všech šest balíků má úplné návrhové údaje a bylo odesláno koordinátorům. Dva body zbývají za návrat a kontrolu nových podpisů."
+      "note": "Karlov vrátil a prošly kontrolou D051, D052, D054 a D056. Jeho dřívější D050 zůstává doložený. Podpisy žadatele a dalších čtyř partnerů nadále čekají."
     },
     {
       "name": "ISKP, podpis a podání",
@@ -1017,7 +1029,7 @@
   "gantt": {
     "start": "2026-12-04",
     "end": "2026-12-30",
-    "note": "K 23. 12. jsou balíky hotové a předané koordinátorům. Zbývají schválení, podpisy a dokončení ISKP21+. Okna do 29. 12. jsou návrh závislý na dostupnosti lidí o svátcích; podání do 30. 12. ve 14:00.",
+    "note": "K 23. 12. večer Karlov vrátil aktuální podpisový balík. U žadatele a ostatních čtyř partnerů ještě zbývají podpisy a schválení, poté dokončení ISKP21+. Okna do 29. 12. jsou návrh závislý na dostupnosti lidí o svátcích; podání do 30. 12. ve 14:00.",
     "rows": [
       {
         "id": "g-foundation",
@@ -1092,7 +1104,7 @@
         "end": "2026-12-29",
         "status": "progress",
         "kind": "proposal",
-        "note": "Šest balíků je u koordinátorů. Před podpisy uzavřít návrh žadatele a odpovídající celou žádost. Vrácení podpisů zatím není doložené.",
+        "note": "Karlov má nové D051/D052/D054/D056 zkontrolované a D050 již doložený. Ostatní čtyři partneři a opravená D045/nová D047 žadatele čekají na podpisy; změny rozpočtu by vyžadovaly znovu posoudit soulad.",
         "taskIds": [
           "t-teplysovice",
           "t-school-signatures",
@@ -1202,6 +1214,11 @@
       "date": "2026-12-23",
       "title": "V033: hotové balíky, aktuálně 88/100",
       "description": "Dokončený propočet, cíle, aktivity, tým, přílohy a oprava Karlova. Šest e-mailů s 93 jednotlivými přílohami předáno interním koordinátorům. Nové schválení, podpisy a podání zatím nejsou doložené."
+    },
+    {
+      "date": "2026-12-23",
+      "title": "V034: kompletní podpisový balík Karlova, 89/100",
+      "description": "Přijaty aktuální D051/D052/D054/D056, celkem osm podepsaných stran. D050 školy již doložen. Opravená D045 žadatele a nová D047 čekají na podpis. Zbývajících 6 bodů schválení a podpisy, 5 bodů systém a podání."
     }
   ],
   "sources": [
