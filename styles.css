@@ -21,3 +21,6 @@ nav a{min-width:44px}
 
 /* Keep the current-day guide behind readable phase labels. */
 .gantt-bar{z-index:3;font-size:14px;padding-left:3px;padding-right:3px}.gantt-today-line{z-index:2}
+
+/* Keep the caption centered within the readiness ring at every breakpoint. */
+.ring-center>span{max-width:76px;text-align:center;line-height:1.15}
